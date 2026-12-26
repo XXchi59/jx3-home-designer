@@ -1,0 +1,332 @@
+{
+    "UseDX9Lighting": 0,
+    "UseDX9Detail": 0,
+    "LOD": [
+        {
+            "Group": [
+                {
+                    "Subset": [
+                        {
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_mask_blend.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "Base MRE",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_wood_01_03h_mre.tga"
+                                },
+                                {
+                                    "Name": "Base Tex",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_wood_01_03h.tga"
+                                },
+                                {
+                                    "Name": "BaseColo_type_B",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_paper_01_03h.tga"
+                                },
+                                {
+                                    "Name": "BaseColo_type_G",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_paper_01_02h.tga"
+                                },
+                                {
+                                    "Name": "BaseNormal",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_wood_01_03h_nor.tga"
+                                },
+                                {
+                                    "Name": "BaseNormal_2",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_wood_01_03h_nor.tga"
+                                },
+                                {
+                                    "Name": "MRE_type_B",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_paper_01_03h_mre.tga"
+                                },
+                                {
+                                    "Name": "MRE_type_G",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_paper_01_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Mask_Type",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\hf_house01_m_wall_01_04h_mask_type.tga"
+                                },
+                                {
+                                    "Name": "Model Normal",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\hf_house01_m_wall_01_04h_nor.tga"
+                                },
+                                {
+                                    "Name": "Normal_type_B",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_paper_01_03h_nor.tga"
+                                },
+                                {
+                                    "Name": "Normal_type_G",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\ty_tiling_m_paper_01_01h_nor.tga"
+                                },
+                                {
+                                    "Name": "RGBA_Mask",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\hf_house01_m_wall_01_04h_mask.tga"
+                                },
+                                {
+                                    "Name": "Base_A通道贴图旋转",
+                                    "Type": "Float",
+                                    "Value": -0.5
+                                },
+                                {
+                                    "Name": "MASK对比度",
+                                    "Type": "Float",
+                                    "Value": 0.8299999833106995
+                                },
+                                {
+                                    "Name": "粗糙度(金属)",
+                                    "Type": "Float",
+                                    "Value": 0.17560000717639924
+                                },
+                                {
+                                    "Name": "粗糙度_(基础底层)",
+                                    "Type": "Float",
+                                    "Value": 1.2645000219345093
+                                },
+                                {
+                                    "Name": "粗糙度_type_B",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "粗糙度_type_G",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "法线角度旋转",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "法线强度 （基础底层）",
+                                    "Type": "Float",
+                                    "Value": 0.07270000129938126
+                                },
+                                {
+                                    "Name": "法线强度_type_B",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "法线强度_type_G",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "高亮划痕粗糙度",
+                                    "Type": "Float",
+                                    "Value": 0.12139999866485596
+                                },
+                                {
+                                    "Name": "金属度(金属)",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "金属污垢对比度",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "金属污渍粗糙度",
+                                    "Type": "Float",
+                                    "Value": 0.7889999747276306
+                                },
+                                {
+                                    "Name": "磨损划痕_Ro",
+                                    "Type": "Float",
+                                    "Value": 0.4032999873161316
+                                },
+                                {
+                                    "Name": "磨损划痕对比度",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "污垢对比度",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "污垢灰尘_Ro",
+                                    "Type": "Float",
+                                    "Value": 0.6410999894142151
+                                },
+                                {
+                                    "Name": "自定义_Ro",
+                                    "Type": "Float",
+                                    "Value": 0.6000000238418579
+                                },
+                                {
+                                    "Name": "Base_UV平移",
+                                    "Type": "Float2",
+                                    "Value": [
+                                        0.0,
+                                        0.0
+                                    ]
+                                },
+                                {
+                                    "Name": "Base_UV缩放",
+                                    "Type": "Float2",
+                                    "Value": [
+                                        2.0,
+                                        2.0
+                                    ]
+                                },
+                                {
+                                    "Name": "UV平移_type_B",
+                                    "Type": "Float2",
+                                    "Value": [
+                                        0.0,
+                                        0.6534000039100647
+                                    ]
+                                },
+                                {
+                                    "Name": "UV平移_type_G",
+                                    "Type": "Float2",
+                                    "Value": [
+                                        0.3075000047683716,
+                                        -0.45719999074935915
+                                    ]
+                                },
+                                {
+                                    "Name": "UV缩放_type_B",
+                                    "Type": "Float2",
+                                    "Value": [
+                                        1.0,
+                                        7.80109977722168
+                                    ]
+                                },
+                                {
+                                    "Name": "UV缩放_type_G",
+                                    "Type": "Float2",
+                                    "Value": [
+                                        2.0,
+                                        2.0
+                                    ]
+                                },
+                                {
+                                    "Name": "灰尘颜色",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6052796244621277,
+                                        0.694621205329895,
+                                        0.7771419882774353,
+                                        1.2057000398635865
+                                    ]
+                                },
+                                {
+                                    "Name": "金属高亮划痕",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.8399938941001892,
+                                        0.6564431190490723,
+                                        0.26399633288383486,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "金属污渍",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.3792324662208557,
+                                        0.005508507136255503,
+                                        0.573769748210907,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "金属颜色",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6208743453025818,
+                                        0.3294117748737335,
+                                        0.0313725508749485,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "磨损颜色",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.9176470637321472,
+                                        0.6264743804931641,
+                                        0.7027084827423096,
+                                        1.2000000476837159
+                                    ]
+                                },
+                                {
+                                    "Name": "偏色_type_B",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6352941393852234,
+                                        0.27843138575553896,
+                                        0.11253528296947479,
+                                        1.100000023841858
+                                    ]
+                                },
+                                {
+                                    "Name": "偏色_type_G",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.7582360506057739,
+                                        0.7960784435272217,
+                                        0.8941176533699036,
+                                        0.800000011920929
+                                    ]
+                                },
+                                {
+                                    "Name": "偏色（基础底层）",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "自定义_颜色",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.09143205732107163,
+                                        0.03343251720070839,
+                                        0.06829938292503357,
+                                        1.5635000467300416
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,1040 @@
+{
+    "UseDX9Lighting": 0,
+    "UseDX9Detail": 0,
+    "EnableRenderCache": 0,
+    "LOD": [
+        {
+            "Group": [
+                {
+                    "Name": "白",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_emissive_lod1.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001_mre.tga"
+                                },
+                                {
+                                    "Name": "Specular",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "emsvStrength",
+                                    "Type": "Float",
+                                    "Value": 10.0
+                                },
+                                {
+                                    "Name": "呼吸快慢(0为持续发光)",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "呼吸最低亮度",
+                                    "Type": "Float",
+                                    "Value": 0.20000000298023225
+                                },
+                                {
+                                    "Name": "自发光开关",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.5771420001983643,
+                                        0.5771420001983643,
+                                        0.5771420001983643,
+                                        1.0
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Name": "蓝",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_emissive_lod1.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 1,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001_mre.tga"
+                                },
+                                {
+                                    "Name": "Specular",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "emsvStrength",
+                                    "Type": "Float",
+                                    "Value": 10.0
+                                },
+                                {
+                                    "Name": "呼吸快慢(0为持续发光)",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "呼吸最低亮度",
+                                    "Type": "Float",
+                                    "Value": 0.20000000298023225
+                                },
+                                {
+                                    "Name": "自发光开关",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.07428091764450073,
+                                        0.3950408101081848,
+                                        1.0,
+                                        1.2000000476837159
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Name": "绿",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_emissive_lod1.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001_mre.tga"
+                                },
+                                {
+                                    "Name": "Specular",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "emsvStrength",
+                                    "Type": "Float",
+                                    "Value": 10.0
+                                },
+                                {
+                                    "Name": "呼吸快慢(0为持续发光)",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "呼吸最低亮度",
+                                    "Type": "Float",
+                                    "Value": 0.20000000298023225
+                                },
+                                {
+                                    "Name": "自发光开关",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.0,
+                                        0.6742809414863586,
+                                        0.1419394165277481,
+                                        1.0
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Name": "黄",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_emissive_lod1.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 1,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001_mre.tga"
+                                },
+                                {
+                                    "Name": "Specular",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "emsvStrength",
+                                    "Type": "Float",
+                                    "Value": 10.0
+                                },
+                                {
+                                    "Name": "呼吸快慢(0为持续发光)",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "呼吸最低亮度",
+                                    "Type": "Float",
+                                    "Value": 0.20000000298023225
+                                },
+                                {
+                                    "Name": "自发光开关",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.5657129883766174,
+                                        0.42200350761413576,
+                                        0.058182649314403537,
+                                        1.0
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Name": "紫",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_emissive_lod1.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 1,
+                                "OITOptimiseOption": 0,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001_mre.tga"
+                                },
+                                {
+                                    "Name": "Specular",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "emsvStrength",
+                                    "Type": "Float",
+                                    "Value": 10.0
+                                },
+                                {
+                                    "Name": "呼吸快慢(0为持续发光)",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "呼吸最低亮度",
+                                    "Type": "Float",
+                                    "Value": 0.20000000298023225
+                                },
+                                {
+                                    "Name": "自发光开关",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.5439383387565613,
+                                        0.019851988181471826,
+                                        0.8685740232467651,
+                                        1.2000000476837159
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Name": "橙",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_emissive_lod1.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001_mre.tga"
+                                },
+                                {
+                                    "Name": "Specular",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "emsvStrength",
+                                    "Type": "Float",
+                                    "Value": 10.0
+                                },
+                                {
+                                    "Name": "呼吸快慢(0为持续发光)",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "呼吸最低亮度",
+                                    "Type": "Float",
+                                    "Value": 0.20000000298023225
+                                },
+                                {
+                                    "Name": "自发光开关",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.8228580355644226,
+                                        0.143999382853508,
+                                        0.0,
+                                        1.0
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Name": "红",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_emissive_lod1.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\alpha_001_mre.tga"
+                                },
+                                {
+                                    "Name": "Specular",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "emsvStrength",
+                                    "Type": "Float",
+                                    "Value": 10.0
+                                },
+                                {
+                                    "Name": "呼吸快慢(0为持续发光)",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "呼吸最低亮度",
+                                    "Type": "Float",
+                                    "Value": 0.20000000298023225
+                                },
+                                {
+                                    "Name": "自发光开关",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        0.05600060895085335,
+                                        0.051422905176877978,
+                                        1.2000000476837159
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
