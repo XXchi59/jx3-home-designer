@@ -1,0 +1,1684 @@
+{
+    "LOD": [
+        {
+            "Group": [
+                {
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_cloth_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_nor.tga"
+                                },
+                                {
+                                    "Name": "纤维法线贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "MASK_偏色(RG)流光(BA)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_l.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_mre.tga"
+                                },
+                                {
+                                    "Name": "棉布贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "GlitterCube",
+                                    "Type": "Texture",
+                                    "Value": "data\\public\\evn\\papermill.dds"
+                                },
+                                {
+                                    "Name": "纤维法线贴图UV缩放",
+                                    "Type": "Float",
+                                    "Value": 20
+                                },
+                                {
+                                    "Name": "纤维法线力度",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "棉布柔光范围",
+                                    "Type": "Float",
+                                    "Value": 2
+                                },
+                                {
+                                    "Name": "棉布柔光力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "丝绸-棉布",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "明暗对比",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part01_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "M",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "R",
+                                    "Type": "Float",
+                                    "Value": 0.60000002384186
+                                },
+                                {
+                                    "Name": "MRE模型-纤维",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaDetail",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaExp",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.65142291784286,
+                                        0.4785992205143,
+                                        0.11274891346693,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part02_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.67428094148636,
+                                        0.26045623421669,
+                                        0.071320667862892,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.93714809417725,
+                                        0.37251850962639,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "GlitterPart_R_Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        1,
+                                        1,
+                                        0
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "BlendMode": 0,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 0,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        },
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01_mre.tga"
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.91429007053375,
+                                        0.6785534620285,
+                                        0.11429007351398,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        0.54277867078781,
+                                        0.0096131842583418,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 30,
+                                "AlphaRef2": 230,
+                                "BlendMode": 1,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 0,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_cloth_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_nor.tga"
+                                },
+                                {
+                                    "Name": "纤维法线贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "MASK_偏色(RG)流光(BA)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_l.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_mre.tga"
+                                },
+                                {
+                                    "Name": "棉布贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "GlitterCube",
+                                    "Type": "Texture",
+                                    "Value": "data\\public\\evn\\papermill.dds"
+                                },
+                                {
+                                    "Name": "纤维法线贴图UV缩放",
+                                    "Type": "Float",
+                                    "Value": 20
+                                },
+                                {
+                                    "Name": "纤维法线力度",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "棉布柔光范围",
+                                    "Type": "Float",
+                                    "Value": 2
+                                },
+                                {
+                                    "Name": "棉布柔光力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "丝绸-棉布",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "明暗对比",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part01_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "M",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "R",
+                                    "Type": "Float",
+                                    "Value": 0.60000002384186
+                                },
+                                {
+                                    "Name": "MRE模型-纤维",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaDetail",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaExp",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.58857101202011,
+                                        0.33035781979561,
+                                        0.16412603855133,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part02_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.67428094148636,
+                                        0.15956358611584,
+                                        0.097245745360851,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.93714809417725,
+                                        0.29752039909363,
+                                        0.045059893280268,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "GlitterPart_R_Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        1,
+                                        1,
+                                        0
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "BlendMode": 0,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        },
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01_mre.tga"
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.91429007053375,
+                                        0.21637293696404,
+                                        0.14944685995579,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        0.3007248044014,
+                                        0.12500190734863,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 30,
+                                "AlphaRef2": 230,
+                                "BlendMode": 1,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_cloth_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_nor.tga"
+                                },
+                                {
+                                    "Name": "纤维法线贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "MASK_偏色(RG)流光(BA)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_l.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_mre.tga"
+                                },
+                                {
+                                    "Name": "棉布贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "GlitterCube",
+                                    "Type": "Texture",
+                                    "Value": "data\\public\\evn\\papermill.dds"
+                                },
+                                {
+                                    "Name": "纤维法线贴图UV缩放",
+                                    "Type": "Float",
+                                    "Value": 20
+                                },
+                                {
+                                    "Name": "纤维法线力度",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "棉布柔光范围",
+                                    "Type": "Float",
+                                    "Value": 2
+                                },
+                                {
+                                    "Name": "棉布柔光力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "丝绸-棉布",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "明暗对比",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part01_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "M",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "R",
+                                    "Type": "Float",
+                                    "Value": 0.60000002384186
+                                },
+                                {
+                                    "Name": "MRE模型-纤维",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaDetail",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaExp",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.43343251943588,
+                                        0.43999388813972,
+                                        0.07191576808691,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part02_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.72571909427643,
+                                        0.54595255851746,
+                                        0.062806136906147,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.93714809417725,
+                                        0.37251850962639,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "GlitterPart_R_Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        1,
+                                        1,
+                                        0
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "BlendMode": 0,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        },
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01_mre.tga"
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.80000001192093,
+                                        0.63346302509308,
+                                        0.092317081987858,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        0.82133209705353,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 30,
+                                "AlphaRef2": 230,
+                                "BlendMode": 1,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_cloth_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_nor.tga"
+                                },
+                                {
+                                    "Name": "纤维法线贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "MASK_偏色(RG)流光(BA)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_l.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_mre.tga"
+                                },
+                                {
+                                    "Name": "棉布贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "GlitterCube",
+                                    "Type": "Texture",
+                                    "Value": "data\\public\\evn\\papermill.dds"
+                                },
+                                {
+                                    "Name": "纤维法线贴图UV缩放",
+                                    "Type": "Float",
+                                    "Value": 20
+                                },
+                                {
+                                    "Name": "纤维法线力度",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "棉布柔光范围",
+                                    "Type": "Float",
+                                    "Value": 2
+                                },
+                                {
+                                    "Name": "棉布柔光力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "丝绸-棉布",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "明暗对比",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part01_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "M",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "R",
+                                    "Type": "Float",
+                                    "Value": 0.60000002384186
+                                },
+                                {
+                                    "Name": "MRE模型-纤维",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaDetail",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaExp",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.16543830931187,
+                                        0.42285802960396,
+                                        0.16430914402008,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part02_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.58286410570145,
+                                        0.35835811495781,
+                                        0.050431068986654,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.93714809417725,
+                                        0.37251850962639,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "GlitterPart_R_Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        1,
+                                        1,
+                                        0
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "BlendMode": 0,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        },
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01_mre.tga"
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.25737392902374,
+                                        0.70286107063293,
+                                        0.20483711361885,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.41670861840248,
+                                        1,
+                                        0.25961700081825,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 30,
+                                "AlphaRef2": 230,
+                                "BlendMode": 1,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_cloth_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_nor.tga"
+                                },
+                                {
+                                    "Name": "纤维法线贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "MASK_偏色(RG)流光(BA)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_l.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_mre.tga"
+                                },
+                                {
+                                    "Name": "棉布贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "GlitterCube",
+                                    "Type": "Texture",
+                                    "Value": "data\\public\\evn\\papermill.dds"
+                                },
+                                {
+                                    "Name": "纤维法线贴图UV缩放",
+                                    "Type": "Float",
+                                    "Value": 20
+                                },
+                                {
+                                    "Name": "纤维法线力度",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "棉布柔光范围",
+                                    "Type": "Float",
+                                    "Value": 2
+                                },
+                                {
+                                    "Name": "棉布柔光力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "丝绸-棉布",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "明暗对比",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part01_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "M",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "R",
+                                    "Type": "Float",
+                                    "Value": 0.60000002384186
+                                },
+                                {
+                                    "Name": "MRE模型-纤维",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaDetail",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaExp",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.1057908013463,
+                                        0.36025023460388,
+                                        0.46285191178322,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part02_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.62285798788071,
+                                        0.32112610340118,
+                                        0.053894866257906,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.93714809417725,
+                                        0.37251850962639,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "GlitterPart_R_Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        1,
+                                        1,
+                                        0
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "BlendMode": 0,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        },
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01_mre.tga"
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.21626611053944,
+                                        0.70286107063293,
+                                        0.6706645488739,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.15345998108387,
+                                        0.74697488546371,
+                                        0.83999389410019,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 30,
+                                "AlphaRef2": 230,
+                                "BlendMode": 1,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_cloth_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_nor.tga"
+                                },
+                                {
+                                    "Name": "纤维法线贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "MASK_偏色(RG)流光(BA)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_l.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_02_mre.tga"
+                                },
+                                {
+                                    "Name": "棉布贴图",
+                                    "Type": "Texture",
+                                    "Value": "data\\material\\material\\texture\\fabric_weave.tga"
+                                },
+                                {
+                                    "Name": "GlitterCube",
+                                    "Type": "Texture",
+                                    "Value": "data\\public\\evn\\papermill.dds"
+                                },
+                                {
+                                    "Name": "纤维法线贴图UV缩放",
+                                    "Type": "Float",
+                                    "Value": 20
+                                },
+                                {
+                                    "Name": "纤维法线力度",
+                                    "Type": "Float",
+                                    "Value": 0.5
+                                },
+                                {
+                                    "Name": "棉布柔光范围",
+                                    "Type": "Float",
+                                    "Value": 2
+                                },
+                                {
+                                    "Name": "棉布柔光力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "丝绸-棉布",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "明暗对比",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part02_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part01_手绘细节",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_旧颜色影响系数",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "part01_着色力度",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "M",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "R",
+                                    "Type": "Float",
+                                    "Value": 0.60000002384186
+                                },
+                                {
+                                    "Name": "MRE模型-纤维",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaDetail",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "AlphaExp",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "part02_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.37112993001938,
+                                        0.27043563127518,
+                                        0.57714200019836,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part02_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.67428094148636,
+                                        0.26742962002754,
+                                        0.03889524564147,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "part01_color_dark",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.93714809417725,
+                                        0.37251850962639,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "GlitterPart_R_Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        1,
+                                        1,
+                                        0
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "BlendMode": 0,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        },
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_lod2.jsondef",
+                                "Version": 2
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed3_1_1017_01_mre.tga"
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.24328984320164,
+                                        0.29852750897408,
+                                        0.70286107063293,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.26923018693924,
+                                        0.28883802890778,
+                                        1,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 30,
+                                "AlphaRef2": 230,
+                                "BlendMode": 1,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "UseDX9Detail": 0,
+    "UseDX9Lighting": 0
+}

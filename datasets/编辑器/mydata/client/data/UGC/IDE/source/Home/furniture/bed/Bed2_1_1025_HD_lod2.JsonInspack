@@ -1,0 +1,2164 @@
+{
+    "UseDX9Lighting": 0,
+    "UseDX9Detail": 0,
+    "LOD": [
+        {
+            "Group": [
+                {
+                    "Name": "原色",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.23488213121891023,
+                                        0.4285648763179779,
+                                        0.38898298144340517,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6228579878807068,
+                                        0.42427709698677065,
+                                        0.22423133254051209,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "Name": "Subset1",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "TwoSide": 1,
+                                "CreatShadow": 1,
+                                "BlendMode": 12,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.38530001044273379
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.06710000336170197
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.4748912751674652,
+                                        0.6544442176818848,
+                                        0.737148106098175,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.8457160592079163,
+                                        0.8347142934799194,
+                                        0.6668192744255066,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.7657129764556885,
+                                        0.5500877499580383,
+                                        0.2650492191314697,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Name": "红",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.7714350819587708,
+                                        0.3816128671169281,
+                                        0.2670328915119171,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.7428549528121948,
+                                        0.10580606013536453,
+                                        0.0785687044262886,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "Name": "Subset1",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "TwoSide": 1,
+                                "CreatShadow": 1,
+                                "BlendMode": 12,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 2.38100004196167
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.46320000290870669
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.800000011920929,
+                                        0.32237735390663149,
+                                        0.30769819021224978,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        0.7019302845001221,
+                                        0.7293965220451355,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.8114290237426758,
+                                        0.29617762565612795,
+                                        0.2886701822280884,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Name": "黄",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6628519296646118,
+                                        0.443121999502182,
+                                        0.10984969884157181,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.7257190942764282,
+                                        0.366109699010849,
+                                        0.07049667835235596,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "Name": "Subset1",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "TwoSide": 1,
+                                "CreatShadow": 1,
+                                "BlendMode": 12,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 2.38100004196167
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.46320000290870669
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.800000011920929,
+                                        0.47100022435188296,
+                                        0.13846036791801454,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        0.9030136466026306,
+                                        0.6634622812271118,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.8114290237426758,
+                                        0.6676737666130066,
+                                        0.2574807405471802,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Name": "绿",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6535438895225525,
+                                        0.6628519296646118,
+                                        0.26131075620651247,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.20453192293643952,
+                                        0.49713894724845889,
+                                        0.21599145233631135,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "Name": "Subset1",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "TwoSide": 1,
+                                "CreatShadow": 1,
+                                "BlendMode": 12,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 2.38100004196167
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.46320000290870669
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.23327992856502534,
+                                        0.43428701162338259,
+                                        0.2406500279903412,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.799572765827179,
+                                        1.0,
+                                        0.7115434408187866,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.24696727097034455,
+                                        0.41713589429855349,
+                                        0.2366521656513214,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Name": "蓝",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6535438895225525,
+                                        0.6628519296646118,
+                                        0.26131075620651247,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.2401007115840912,
+                                        0.5654688477516174,
+                                        0.6571450233459473,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "Name": "Subset1",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "TwoSide": 1,
+                                "CreatShadow": 1,
+                                "BlendMode": 12,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 2.38100004196167
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.46320000290870669
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.17120622098445893,
+                                        0.3980773687362671,
+                                        0.43428701162338259,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6728465557098389,
+                                        0.8202792406082153,
+                                        0.8971389532089233,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.19653619825839997,
+                                        0.41713589429855349,
+                                        0.40566110610961916,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "Name": "紫",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.6535438895225525,
+                                        0.6628519296646118,
+                                        0.26131075620651247,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.21306172013282777,
+                                        0.21159686148166657,
+                                        0.4571450352668762,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "Name": "Subset1",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material\\mtl_std_colorize_2ly_lod2.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "TwoSide": 1,
+                                "CreatShadow": 1,
+                                "BlendMode": 12,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\bed2_1_1025_02h_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "饱和度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "饱和度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "光滑度调整2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变对比度1",
+                                    "Type": "Float",
+                                    "Value": 2.38100004196167
+                                },
+                                {
+                                    "Name": "渐变对比度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "渐变高度1",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变高度2",
+                                    "Type": "Float",
+                                    "Value": 50.0
+                                },
+                                {
+                                    "Name": "渐变开关1",
+                                    "Type": "Float",
+                                    "Value": 0.46320000290870669
+                                },
+                                {
+                                    "Name": "渐变开关2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "明度1",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "明度2",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "上下反转1",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "上下反转2",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "渐变颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.27779048681259158,
+                                        0.21713587641716004,
+                                        0.43428701162338259,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "渐变颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色1",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.7318684458732605,
+                                        0.6987411379814148,
+                                        0.8971389532089233,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "颜色2",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.26195162534713747,
+                                        0.22494849562644959,
+                                        0.5085679292678833,
+                                        1.0
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
