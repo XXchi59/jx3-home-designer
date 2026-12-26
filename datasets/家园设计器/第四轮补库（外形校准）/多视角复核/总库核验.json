@@ -1,0 +1,117 @@
+{
+  "catalog": {
+    "source": "数据存档/2026-12-16/魔盒图鉴/家具原始图鉴.json",
+    "sha256": "abb22326d2879a1088a0b1f84b9168e20778697565b61d6c3560aaff725a1aa0",
+    "count": 9286,
+    "distinctCatalogIds": 9286,
+    "restored": {
+      "interactive": 1094,
+      "chainPlace": 1691,
+      "forTest": 24
+    },
+    "restoredModels": 2795,
+    "added": {
+      "Frame": 9194,
+      "bSpeical": 4052,
+      "__manufactureID": 2042,
+      "nCatag1Index": 9286,
+      "nCatag2Index": 9286,
+      "nSubgroupID": 8587,
+      "nBrushModeCnt": 432,
+      "bShop": 1178,
+      "bShowWhenNotGot": 2564,
+      "szTip": 1878,
+      "bNew": 540,
+      "Quality": 7363,
+      "QualityLevel": 7363,
+      "Category1": 7363,
+      "Category2": 7363,
+      "Category3": 7363,
+      "Attribute1": 7363,
+      "Attribute2": 7363,
+      "Attribute3": 7363,
+      "Attribute4": 7363,
+      "Attribute5": 7363,
+      "Label": 7363,
+      "Discount": 7363,
+      "Record": 7363,
+      "__canDye": 764,
+      "ReBuyCost": 1495,
+      "__costPerf": 4223,
+      "Architecture": 5491,
+      "Gold": 755,
+      "Coin": 755,
+      "nCatag3Index": 30
+    },
+    "missingAcquisition": [
+      19718,
+      19377,
+      18891,
+      18206,
+      17835,
+      16748,
+      15128,
+      14276,
+      13493,
+      13481,
+      9109
+    ]
+  },
+  "photos": {
+    "measuredAt": "2026-12-21T01:48:49.209Z",
+    "targets": 138,
+    "byStatus": {
+      "只量高度": 5,
+      "宽高估测": 50,
+      "局部待辨": 8,
+      "未能辨认": 29,
+      "可见待量": 21,
+      "宽深估测": 23,
+      "只量深度": 2
+    },
+    "addedModels": 80,
+    "addedMeasurements": 153,
+    "views": [
+      {
+        "view": 0,
+        "source": "家园设计器/第四轮补库（外形校准）/截图/第四轮全景（斜俯视）.png",
+        "sha256": "62bdb967d5c01dba435a182f55f9e1f6e29fb29fd8332e2f36c894a6baf6f737"
+      },
+      {
+        "view": 1,
+        "source": "家园设计器/数据存档/2026-12-21/多视角校准/原图1.png",
+        "sha256": "9a8b0c3a0d00d195aae14cfab0268449c7ce1e885ac140237ddf560a04f3abf0"
+      },
+      {
+        "view": 2,
+        "source": "家园设计器/数据存档/2026-12-21/多视角校准/原图2.png",
+        "sha256": "55c19b29bf07b8ceea1b00f463d16ba9e98afcc97eebeb2bdd0ac12acb2cadb2"
+      },
+      {
+        "view": 3,
+        "source": "家园设计器/数据存档/2026-12-21/多视角校准/原图3.png",
+        "sha256": "4992ade7f43558dfaeaf8891d92fa502a759408e01e7efc14d378dbbdacaad08"
+      },
+      {
+        "view": 4,
+        "source": "家园设计器/数据存档/2026-12-21/多视角校准/原图4.png",
+        "sha256": "7eb1d0b5e0564bf8cf4d07a23dcf81a3ae5042f83e5b70e4f23d395de36abf8b"
+      }
+    ]
+  },
+  "coverage": {
+    "prior": 14,
+    "after": 94,
+    "totalRecords": 181,
+    "xyz": 0
+  },
+  "checks": [
+    "模型号、图鉴号唯一",
+    "短编号、名称与图鉴号反查",
+    "图鉴原字段与总库对照",
+    "样件键与来源格式",
+    "第四轮点位、回导位置、旋转、倍率",
+    "镜像一致",
+    "旧测量、样件与图鉴尺寸保留"
+  ]
+}
