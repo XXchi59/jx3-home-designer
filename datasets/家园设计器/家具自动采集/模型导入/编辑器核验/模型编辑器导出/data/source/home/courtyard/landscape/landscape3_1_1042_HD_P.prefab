@@ -1,0 +1,535 @@
+{
+    "prefab": {
+        "comBasic": {
+            "_tableType": "comBasic",
+            "_tableName": "Basic",
+            "actorLocalMatrix": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "actorRotationCenter": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorScalingCenter": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorScalingRotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorSelectable": 1,
+            "actorBoundBoxMax": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorBoundBoxMin": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "uniformScaling": 0,
+            "_ignoreBatch": 0
+        },
+        "comEditor": {
+            "_tableType": "comEditor",
+            "_tableName": "Editor",
+            "editorOnly": 0,
+            "editorSelectable": 1,
+            "editorVisible": 2,
+            "editorReadOnly": 0,
+            "WOEditorVersion": "1.0",
+            "templateFile": "template_group.json"
+        },
+        "comGroup": {
+            "_tableType": "comGroup",
+            "_tableName": "Group",
+            "enableScaleDelivery": 1,
+            "elements": {
+                "_tableType": "ObjContainer",
+                "count": 3,
+                "id": 3,
+                "item_0": {
+                    "_tableName": "Group Axis",
+                    "Version": 1,
+                    "comBasic": {
+                        "_tableType": "comBasic",
+                        "_tableName": "Basic",
+                        "actorLocalMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorRotationCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingRotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorSelectable": 1,
+                        "actorBoundBoxMax": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorBoundBoxMin": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "uniformScaling": 0,
+                        "_ignoreBatch": 0
+                    },
+                    "comCustomInfo": {
+                        "_tableType": "comCustomInfo",
+                        "_tableName": "Custom Info",
+                        "tagFlags": 31,
+                        "graphicsLevel": 1,
+                        "tagOrnamentInMB": 0,
+                        "tagDisableOCInMB": 0,
+                        "tagPlayDefaultAni": 0,
+                        "enableClothPhysics": 0,
+                        "logicDayTimeForGDEnv": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    "comLogic": {
+                        "_tableType": "comLogic",
+                        "_tableName": "Logic",
+                        "obstacleOption": 0,
+                        "enablePhysicsConfig": 0,
+                        "logicGroupTags": ""
+                    },
+                    "comEditor": {
+                        "_tableType": "comEditor",
+                        "_tableName": "Editor",
+                        "editorOnly": 0,
+                        "editorSelectable": 1,
+                        "editorVisible": 2,
+                        "editorReadOnly": 0,
+                        "WOEditorVersion": "1.0",
+                        "templateFile": "groupaxis.json"
+                    },
+                    "comRender": {
+                        "_tableType": "comRender",
+                        "_tableName": "Render",
+                        "distantView": 0,
+                        "actorModel": "",
+                        "actorDetailIndex": 0,
+                        "actorAni": "",
+                        "actorStateMachine": "",
+                        "actorAlpha": 1.0,
+                        "actorVisible": 1,
+                        "usedAsIcon": 0,
+                        "acceptDecal": 1,
+                        "acceptBake": 1,
+                        "castViceLightShadow": 0,
+                        "enableViewAngleCull": 1,
+                        "disableCull": 0,
+                        "actorBakeToTerrain": 0,
+                        "actorBakeToTerrainWithPOMOffset": 0,
+                        "nvrtxForceOn": 0,
+                        "nvrtxForceOff": 0,
+                        "nvrtxEffectiveRadius": 10000.0,
+                        "nvrtxCastPointLightShadow": 0,
+                        "nvrtxHighPrecision": 0,
+                        "nvrtxComputeExclusiveAnimation": 0,
+                        "actorFluxCollision": 0,
+                        "actorFluxGhost": 0,
+                        "actorFluxMeshForceMtl": 0,
+                        "FluxMesh": 0,
+                        "actorFluxSnowCollision": 0,
+                        "actorFluxSnowCollisionExclude": 0,
+                        "modelFusionState": 0,
+                        "enableMossMask": 1,
+                        "enableCoverMap2.0": 0,
+                        "actorGenerateConfigFile": "",
+                        "actorGenerateIntersection": 0,
+                        "actorEditGIConfig": 0,
+                        "actorDetailName": ""
+                    },
+                    "comGroupAxis": {
+                        "_tableType": "comGroupAxis",
+                        "_tableName": "GroupAxis"
+                    },
+                    "_tableType": "GroupAxis"
+                },
+                "item_1": {
+                    "_tableName": "HouseModel Box",
+                    "Version": 1,
+                    "comBasic": {
+                        "_tableType": "comBasic",
+                        "_tableName": "Basic",
+                        "actorLocalMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorRotationCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingRotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorSelectable": 1,
+                        "actorBoundBoxMax": [
+                            400.0,
+                            400.0,
+                            400.0
+                        ],
+                        "actorBoundBoxMin": [
+                            -400.0,
+                            0.0,
+                            -400.0
+                        ],
+                        "uniformScaling": 0,
+                        "_ignoreBatch": 0
+                    },
+                    "comCustomInfo": {
+                        "_tableType": "comCustomInfo",
+                        "_tableName": "Custom Info",
+                        "tagFlags": 31,
+                        "graphicsLevel": 1,
+                        "tagOrnamentInMB": 0,
+                        "tagDisableOCInMB": 0,
+                        "tagPlayDefaultAni": 0,
+                        "enableClothPhysics": 0,
+                        "logicDayTimeForGDEnv": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    "comLogic": {
+                        "_tableType": "comLogic",
+                        "_tableName": "Logic",
+                        "obstacleOption": 0,
+                        "enablePhysicsConfig": 0,
+                        "logicGroupTags": ""
+                    },
+                    "comEditor": {
+                        "_tableType": "comEditor",
+                        "_tableName": "Editor",
+                        "editorOnly": 0,
+                        "editorSelectable": 1,
+                        "editorVisible": 2,
+                        "editorReadOnly": 0,
+                        "WOEditorVersion": "1.0",
+                        "templateFile": "housemodelbox.json"
+                    },
+                    "comHouseModelBox": {
+                        "_tableType": "comHouseModelBox",
+                        "_tableName": "HouseModelBox",
+                        "Min": [
+                            -400.0,
+                            0.0,
+                            -400.0
+                        ],
+                        "Max": [
+                            400.0,
+                            400.0,
+                            400.0
+                        ]
+                    },
+                    "_tableType": "HouseModelBox"
+                },
+                "item_2": {
+                    "_tableName": "WJ_hlg∂Ï—º…±µ∞∏‚001_001a_HD",
+                    "Version": 1,
+                    "comBasic": {
+                        "_tableType": "comBasic",
+                        "_tableName": "Basic",
+                        "actorLocalMatrix": [
+                            0.8800000548362732,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.8800000548362732,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.8800000548362732,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorRotationCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingRotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorSelectable": 1,
+                        "actorBoundBoxMax": [
+                            617.108642578125,
+                            995.7228393554688,
+                            617.1087646484375
+                        ],
+                        "actorBoundBoxMin": [
+                            -617.108642578125,
+                            -0.000041373816202394667,
+                            -617.1087646484375
+                        ],
+                        "uniformScaling": 1,
+                        "_ignoreBatch": 0
+                    },
+                    "comCustomInfo": {
+                        "_tableType": "comCustomInfo",
+                        "_tableName": "Custom Info",
+                        "tagFlags": 31,
+                        "graphicsLevel": 1,
+                        "tagOrnamentInMB": 0,
+                        "tagDisableOCInMB": 0,
+                        "tagPlayDefaultAni": 0,
+                        "enableClothPhysics": 0,
+                        "logicDayTimeForGDEnv": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ]
+                    },
+                    "comLogic": {
+                        "_tableType": "comLogic",
+                        "_tableName": "Logic",
+                        "obstacleOption": 0,
+                        "enablePhysicsConfig": 0,
+                        "logicGroupTags": ""
+                    },
+                    "comEditor": {
+                        "_tableType": "comEditor",
+                        "_tableName": "Editor",
+                        "editorOnly": 0,
+                        "editorSelectable": 1,
+                        "editorVisible": 2,
+                        "editorReadOnly": 0,
+                        "WOEditorVersion": "1.0",
+                        "templateFile": "npc.json"
+                    },
+                    "comRender": {
+                        "_tableType": "comRender",
+                        "_tableName": "Render",
+                        "distantView": 0,
+                        "actorModel": "data\\source\\doodad\\ª∂¿÷π»\\wj_hlg∂Ï—º…±µ∞∏‚001_001a_hd.mesh",
+                        "actorDetailIndex": 0,
+                        "actorAni": "data/source/doodad/ª∂¿÷π»/WJ_hlg∂Ï—º…±µ∞∏‚001_001a_st01_HD.ani",
+                        "actorStateMachine": "",
+                        "actorAlpha": 1.0,
+                        "actorVisible": 1,
+                        "usedAsIcon": 0,
+                        "acceptDecal": 1,
+                        "acceptBake": 1,
+                        "castViceLightShadow": 0,
+                        "enableViewAngleCull": 1,
+                        "disableCull": 0,
+                        "actorBakeToTerrain": 0,
+                        "actorBakeToTerrainWithPOMOffset": 0,
+                        "nvrtxForceOn": 0,
+                        "nvrtxForceOff": 0,
+                        "nvrtxEffectiveRadius": 10000.0,
+                        "nvrtxCastPointLightShadow": 0,
+                        "nvrtxHighPrecision": 0,
+                        "nvrtxComputeExclusiveAnimation": 0,
+                        "actorFluxCollision": 0,
+                        "actorFluxGhost": 0,
+                        "actorFluxMeshForceMtl": 0,
+                        "FluxMesh": 0,
+                        "actorFluxSnowCollision": 0,
+                        "actorFluxSnowCollisionExclude": 0,
+                        "modelFusionState": 0,
+                        "enableMossMask": 1,
+                        "enableCoverMap2.0": 0,
+                        "actorGenerateConfigFile": "",
+                        "actorGenerateIntersection": 0,
+                        "actorEditGIConfig": 0,
+                        "actorDetailName": "DefaultGroupName"
+                    },
+                    "comFluxParam": {
+                        "bNeedGenMergeSnowFlag": 0,
+                        "_tableType": "comFluxParam",
+                        "_tableName": "Flux Param For Model",
+                        "mRandomParticleNum": 800000,
+                        "mThickNess": 0.15000000596046449,
+                        "mVertexIdentity": 150000,
+                        "mExpectedVertexCountPerMesh": 10000,
+                        "mCellSize": 0.15000000596046449,
+                        "mParticleRadius": 0.15000000596046449,
+                        "mHeightDiffThreshold": 2.0,
+                        "mMaskWeightCoefficient": 1.0,
+                        "actorGenerateModelSnowTemplateMtl": "data/material/Material/flux/FluxSnowDefault.JsonInspack",
+                        "actorFluxMeshMtl": ""
+                    },
+                    "_tableType": "NPC"
+                }
+            },
+            "clusterBakeAlone": 0,
+            "clusterBakeCoverHLODSetting": 0,
+            "clusterBakeReduceTo": 3,
+            "clusterBakeTextureSize": 512,
+            "userdata": ""
+        },
+        "_tableName": "Group",
+        "Version": 1,
+        "comCustomInfo": {
+            "_tableType": "comCustomInfo",
+            "_tableName": "Custom Info",
+            "tagFlags": 31,
+            "graphicsLevel": 1,
+            "tagOrnamentInMB": 0,
+            "tagDisableOCInMB": 0,
+            "tagPlayDefaultAni": 0,
+            "enableClothPhysics": 0,
+            "logicDayTimeForGDEnv": [
+                0.0,
+                0.0,
+                0.0
+            ]
+        },
+        "comLogic": {
+            "_tableType": "comLogic",
+            "_tableName": "Logic",
+            "obstacleOption": 0,
+            "enablePhysicsConfig": 0,
+            "logicGroupTags": ""
+        },
+        "comRender": {
+            "_tableType": "comRender",
+            "_tableName": "Render",
+            "distantView": 0,
+            "actorModel": "",
+            "actorDetailIndex": 0,
+            "actorAni": "",
+            "actorStateMachine": "",
+            "actorAlpha": 1.0,
+            "actorVisible": 1,
+            "usedAsIcon": 0,
+            "acceptDecal": 1,
+            "acceptBake": 1,
+            "castViceLightShadow": 0,
+            "enableViewAngleCull": 1,
+            "disableCull": 0,
+            "actorBakeToTerrain": 0,
+            "actorBakeToTerrainWithPOMOffset": 0,
+            "nvrtxForceOn": 0,
+            "nvrtxForceOff": 0,
+            "nvrtxEffectiveRadius": 10000.0,
+            "nvrtxCastPointLightShadow": 0,
+            "nvrtxHighPrecision": 0,
+            "nvrtxComputeExclusiveAnimation": 0,
+            "actorFluxCollision": 0,
+            "actorFluxGhost": 0,
+            "actorFluxMeshForceMtl": 0,
+            "FluxMesh": 0,
+            "actorFluxSnowCollision": 0,
+            "actorFluxSnowCollisionExclude": 0,
+            "modelFusionState": 0,
+            "enableMossMask": 1,
+            "enableCoverMap2.0": 0,
+            "actorGenerateConfigFile": "",
+            "actorGenerateIntersection": 0,
+            "actorEditGIConfig": 0,
+            "actorDetailName": ""
+        },
+        "comGroupBBox": {
+            "_tableType": "comGroupBBox",
+            "_tableName": "GroupBBox",
+            "BBoxMax": [
+                617.108642578125,
+                995.7228393554688,
+                617.1087646484375
+            ],
+            "BBoxMin": [
+                -617.108642578125,
+                -0.000041373816202394667,
+                -617.1087646484375
+            ]
+        },
+        "_tableType": "Group",
+        "comPrefab": {
+            "_tableType": "comPrefab",
+            "_tableName": "Prefab Instance",
+            "connectToPrefab": 1,
+            "prefabID": "{7847afb5-e59d-44c8-81de-ce3081814ad3}",
+            "prefabFile": "data/source/Home/courtyard/landscape/landscape3_1_1042_HD_P.prefab",
+            "_apply": 0,
+            "_revert": 0
+        }
+    }
+}
