@@ -51,19 +51,15 @@ function makeVault(kit,save){
       b.textContent=n.toLocaleString('zh-CN');s.textContent=text;d.append(b,s);$('.metrics').append(d)
     }
     $('.counts').textContent=c.sources+' 份来源　·　新候选 '+c.newCandidates.length+' 款　·　可疑待核 '+c.review.length+' 款　·　已截图测量 '+c.screenshotModels+' 款　·　组合 '+JXGroups.records().length+' 组'
-    const returns=[...store.values()].filter(s=>s.origin==='游戏目录存档'||s.origin==='手动导入')
-    const seen=new Set(returns.flatMap(s=>Object.keys(s.models)))
-    const pending=kit.packPlan.filter(p=>!seen.has(String(p.model)))
     const axes=targets.map(t=>i.byModel[t.model]?.axes||'')
     const count=key=>axes.filter(a=>a===key).length
-    v('batch04').textContent=(complete?'已收录四轮回导。':'')+'第四轮 '+returned.length+' / '+planned+' 件 · '+
+    v('batch04').textContent='第四轮 '+returned.length+' / '+planned+' 件 · '+
       new Set(returned.map(t=>t.model)).size+' 种型号。'+(complete?targets.length+' 款目标和 '+rulers.length+' 件标尺的摆放、挂接一致。':'')+
       '截图估测涵盖 '+(targets.length-count(''))+' 款，三轴 '+count('XYZ')+' 款，宽高 '+count('XY')+' 款，宽深 '+count('XZ')+
       ' 款，高深 '+count('YZ')+' 款，单轴 '+axes.filter(a=>a.length===1).length+' 款。还有 '+count('')+' 款缺少截图尺寸。'
     const geometries=Object.values(JXPreview.resolveAll(lib.geometry,JXMeasure.records()))
     const n=geometries.filter(g=>g.size.every(x=>x>0)).length, conflicts=geometries.filter(g=>g.conflict).length
-    $('.next').textContent='本地预览资料　·　'+n.toLocaleString('zh-CN')+' 款有三轴参考，其中含估算。共 '+conflicts+' 款有冲突，'+c.xyzMeasured+' 款有三轴截图记录。'+
-      (pending.length?'首轮还有 '+pending.length+' 款待核。':'')+'另有 '+lib.measureStats.outlined+' 款图鉴投影轮廓、'+lib.measureStats.verifiedSockets+' 处挂接坐标。请只采集真实游戏导出。'
+    $('.next').textContent='本地预览资料　·　'+n.toLocaleString('zh-CN')+' 款有三轴参考，其中含估算。共 '+conflicts+' 款有冲突，'+c.xyzMeasured+' 款有三轴截图记录。'+'另有 '+lib.measureStats.outlined+' 款图鉴投影轮廓、'+lib.measureStats.verifiedSockets+' 处挂接坐标。请只采集真实游戏导出。'
     $('tbody').replaceChildren()
     for(const t of i.queryOrder){
       const row=document.createElement('tr')

@@ -5,7 +5,6 @@ const assert = require('node:assert/strict')
 const {createHash} = require('node:crypto')
 const {gzipSync} = require('node:zlib')
 const scene = require('../lib/scene.js')
-const library = require('../lib/library.js')
 const root = path.resolve(__dirname,'..')
 const read = name => fs.readFileSync(path.join(root,name))
 const json = name => JSON.parse(read(name).toString('utf8').replace(/^\uFEFF/,''))
@@ -66,42 +65,24 @@ function examples(lib) {
   example.tree = {name,b64:tree.toString('base64')}
   return {example,packPlan,missing}
 }
-function photoSheets(base) {
-  const sheets = {}
-  for (const {image,rows,source,sheetsDir} of Object.values(base.photoCalibrations)) {
-    for (const row of rows) {
-      const sheet = row.image || image
-      if (!sheet || sheets[sheet.name]) continue
-      const file = path.resolve(root,'datasets',sheetsDir||path.dirname(source),sheet.name)
-      assert(file.startsWith(path.join(root,'datasets','家园设计器')+path.sep))
-      const buffer = fs.readFileSync(file)
-      assert.equal(digest(buffer),sheet.sha256,sheet.name)
-      sheets[sheet.name] = buffer.toString('base64')
-    }
-  }
-  return sheets
-}
 function kit() {
-  const master = json('datasets/家园设计器/家具总库/家具总库.json')
-  assert.equal(master.schema,library.schema)
+  const base = json('data/furniture.json')
   const lib = catalogue()
   const sample = examples(lib)
   Object.assign(lib,{
     design:readModels(),designStats:manifest.stats,basement:json('models/basement.json'),
     images:json('data/outlines.json'),evidence:json('data/evidence.json'),
-    geometry:json('data/geometry.json'),photoSheets:photoSheets(master.base)
+    geometry:json('data/geometry.json')
   })
   assert.equal(Object.keys(lib.models).length,manifest.stats.total)
   assert.equal(Object.keys(lib.design).length,manifest.stats.total)
   for (const [id,model] of Object.entries(lib.design)) {
     assert.equal(model.name,lib.models[id][0],id)
     assert.equal(model.catalogId,lib.models[id][2],id)
-    assert.equal(model.name,master.base.byModel[id].name,id)
-    assert.deepEqual(lib.geometry[id],master.base.byModel[id].geometry,id)
+    assert.equal(model.name,base.byModel[id].name,id)
+    assert.deepEqual(lib.geometry[id],base.byModel[id].geometry,id)
   }
-  const sources = master.sources.map(library.validate)
-  assert.equal(new Set(sources.map(s=>s.token)).size,sources.length)
-  return {lib,...sample,sources,intake:master.intake,measurements:master.measurements,groups:[],
-    db:gzipSync(JSON.stringify(master.base)).toString('base64')}
+  return {lib,...sample,sources:[],intake:{},measurements:json('data/measurements.json'),groups:[],
+    db:gzipSync(JSON.stringify(base)).toString('base64')}
 }
 module.exports = {kit,examples,readModels,readPack,manifest,catalogue,read,digest,root,json}

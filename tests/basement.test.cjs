@@ -2,9 +2,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path')
 const {catalogue}=require('../scripts/data.cjs'),B=require('../lib/basement.js'),S=require('../lib/scene.js')
 const specs=require('../models/basement.json'),lib=catalogue()
-const base=path.resolve(__dirname,'../datasets/家园设计器/数据存档/2026-12-16/项目底稿')
-const load=name=>S.read(fs.readFileSync(path.join(base,name)),name,lib)
-const empty=load('空的私宅.blueprintx16')
+const empty=S.read(fs.readFileSync(path.join(__dirname,'../data/samples/collection.blueprintx16')),'样例',lib)
 const maskFor=(mask,i)=>i===5?mask&96:mask&(1<<i)
 test('六款地下室按每个开口方向核对形态、实墙与挂面',()=>{
   for(const model of Object.values(specs)){
@@ -20,13 +18,6 @@ test('六款地下室按每个开口方向核对形态、实墙与挂面',()=>{
     }
     assert.equal(used.size,24)
   }
-})
-test('原始混合规格样件七格均与 4 米和 8 米结构相符',()=>{
-  const state=B.open(load('11.blueprintx16'))
-  assert.deepEqual(state.problems,[])
-  assert.equal(state.map.size,7)
-  assert.equal(new Set([...state.map.values()].map(c=>c.id)).size,6)
-  assert.equal(state.isolated.size,0)
 })
 test('六种规格连排挖掘、入口迁移、上下连通、回填和二次读写',()=>{
   for(const id of Object.keys(specs).map(Number)){
