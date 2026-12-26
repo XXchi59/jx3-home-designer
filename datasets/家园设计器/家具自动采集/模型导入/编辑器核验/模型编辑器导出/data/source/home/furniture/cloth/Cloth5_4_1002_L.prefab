@@ -1,0 +1,861 @@
+{
+    "prefab": {
+        "Version": 1,
+        "_tableName": "Group",
+        "_tableType": "Group",
+        "comBasic": {
+            "_ignoreBatch": 0,
+            "_tableName": "Basic",
+            "_tableType": "comBasic",
+            "actorBoundBoxFrequency": 50,
+            "actorBoundBoxMax": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorBoundBoxMin": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorLocalMatrix": [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                2455.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "actorRotationCenter": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorScalingCenter": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorScalingRotation": [
+                0.0,
+                0.0,
+                0.0
+            ],
+            "actorSelectable": 1,
+            "uniformScaling": 0
+        },
+        "comEditor": {
+            "SaveAsSceneNode": 0,
+            "_tableName": "Editor",
+            "_tableType": "comEditor",
+            "editorDeletable": 1,
+            "editorOnly": 0,
+            "editorReadOnly": 0,
+            "editorSelectable": 1,
+            "editorVisible": 2,
+            "enableGroup": 1,
+            "isSingleton": 0,
+            "listInResourcePanel": 1,
+            "saveSeparatelyFlag": 0,
+            "templateFile": "template_group.json"
+        },
+        "comGroup": {
+            "_tableName": "Group",
+            "_tableType": "comGroup",
+            "clusterBakeAlone": 0,
+            "clusterBakeReduceTo": 0,
+            "clusterBakeTextureSize": 512,
+            "elements": {
+                "_tableType": "ObjContainer",
+                "count": 4,
+                "id": 4,
+                "item_0": {
+                    "Version": 1,
+                    "_tableName": "Point Light",
+                    "_tableType": "PointLight",
+                    "comBasic": {
+                        "_ignoreBatch": 0,
+                        "_tableName": "Basic",
+                        "_tableType": "comBasic",
+                        "actorBoundBoxFrequency": 1000,
+                        "actorBoundBoxMax": [
+                            3652.70263671875,
+                            1083.4091796875,
+                            1363.14794921875
+                        ],
+                        "actorBoundBoxMin": [
+                            1252.70263671875,
+                            -1316.5908203125,
+                            -1036.85205078125
+                        ],
+                        "actorLocalMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            -2.29736328125,
+                            -116.5908203125,
+                            163.14794921875,
+                            1.0
+                        ],
+                        "actorRotationCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingRotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorSelectable": 1,
+                        "uniformScaling": 0
+                    },
+                    "comEditor": {
+                        "SaveAsSceneNode": 0,
+                        "_tableName": "Editor",
+                        "_tableType": "comEditor",
+                        "editorDeletable": 1,
+                        "editorOnly": 0,
+                        "editorReadOnly": 0,
+                        "editorSelectable": 1,
+                        "editorVisible": 2,
+                        "enableGroup": 1,
+                        "isSingleton": 0,
+                        "listInResourcePanel": 1,
+                        "saveSeparatelyFlag": 0,
+                        "templateFile": "light/point_light.json"
+                    },
+                    "comGroup": {
+                        "_tableName": "Group",
+                        "_tableType": "comGroup",
+                        "clusterBakeAlone": 0,
+                        "clusterBakeReduceTo": 0,
+                        "clusterBakeTextureSize": 512,
+                        "elements": {
+                            "_tableType": "ObjContainer",
+                            "count": 1,
+                            "id": 1,
+                            "item_0": {
+                                "Version": 1,
+                                "_tableName": "Icon",
+                                "_tableType": "Icon",
+                                "comBasic": {
+                                    "_ignoreBatch": 0,
+                                    "_tableName": "Basic",
+                                    "_tableType": "comBasic",
+                                    "actorBoundBoxFrequency": 1000,
+                                    "actorBoundBoxMax": [
+                                        2502.70263671875,
+                                        -16.5908203125,
+                                        213.14794921875
+                                    ],
+                                    "actorBoundBoxMin": [
+                                        2402.70263671875,
+                                        -116.59082794189453,
+                                        113.14794921875
+                                    ],
+                                    "actorLocalMatrix": [
+                                        1.0,
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0,
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0,
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ],
+                                    "actorRotationCenter": [
+                                        0.0,
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "actorScalingCenter": [
+                                        0.0,
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "actorScalingRotation": [
+                                        0.0,
+                                        0.0,
+                                        0.0
+                                    ],
+                                    "actorSelectable": 1,
+                                    "uniformScaling": 0
+                                },
+                                "comEditor": {
+                                    "SaveAsSceneNode": 0,
+                                    "_tableName": "Editor",
+                                    "_tableType": "comEditor",
+                                    "editorDeletable": 1,
+                                    "editorOnly": 0,
+                                    "editorReadOnly": 0,
+                                    "editorSelectable": 1,
+                                    "editorVisible": 2,
+                                    "enableGroup": 1,
+                                    "isSingleton": 0,
+                                    "listInResourcePanel": 1,
+                                    "saveSeparatelyFlag": 0,
+                                    "templateFile": "_editor/icon.json"
+                                },
+                                "comHitTestBox": {
+                                    "_tableName": "Hit test box",
+                                    "_tableType": "comHitTestBox",
+                                    "hitTestBoxSelectable": 1,
+                                    "hitTestBoxType": 0,
+                                    "hitTestBoxUpdate": 0
+                                },
+                                "comRender": {
+                                    "_operator_actorMtl": 0,
+                                    "_tableName": "Render",
+                                    "_tableType": "comRender",
+                                    "acceptBake": 1,
+                                    "acceptDecal": 1,
+                                    "actorAlpha": 1.0,
+                                    "actorAni": "",
+                                    "actorBoundBoxColor": [
+                                        1.0,
+                                        1.0,
+                                        0.0,
+                                        1.0
+                                    ],
+                                    "actorBoundBoxGeometryColor": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        0.10000000149011612
+                                    ],
+                                    "actorDetailIndex": 0,
+                                    "actorEnableRender": 1,
+                                    "actorModel": "data/editor/sceneEditor/Icons/PointLight.pss",
+                                    "actorMtl": "",
+                                    "actorStateMachine": "",
+                                    "actorVisible": 1,
+                                    "castViceLightShadow": 0,
+                                    "modelSet": "",
+                                    "nvrtxCastPointLightShadow": 0,
+                                    "nvrtxComputeExclusiveAnimation": 0,
+                                    "nvrtxEffectiveRadius": 10000.0,
+                                    "nvrtxForceOff": 0,
+                                    "nvrtxForceOn": 0,
+                                    "nvrtxHighPrecision": 0,
+                                    "renderLevel": 1,
+                                    "usedAsIcon": 1
+                                }
+                            }
+                        },
+                        "enableScaleDelivery": 1,
+                        "selectAll": 1,
+                        "userdata": ""
+                    },
+                    "comPointLight": {
+                        "PLCastShadow": 0,
+                        "PLDepthBias": 0.0010000000474974514,
+                        "PLDynamicShadow": 0,
+                        "PLEndTime": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "PLFlashDarkness": 0.0,
+                        "PLForRTX": 0,
+                        "PLFrequency": 0.0,
+                        "PLInnerRadius": 250.0,
+                        "PLIntensityAtten": 1.0,
+                        "PLMaterialPath": "",
+                        "PLNearPlane": 10.0,
+                        "PLStartTime": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "PLStrength": 1.0,
+                        "PLTextureMaskPath": "",
+                        "PLTextureSize": 256,
+                        "_tableName": "Point Light",
+                        "_tableType": "comPointLight",
+                        "iesIntensityScale": 1.0,
+                        "maskLength": 0.0,
+                        "maskOuterLength": 0.0,
+                        "maskPosPow": [
+                            1.0,
+                            1.0,
+                            1.0
+                        ],
+                        "maskScale": 0.0,
+                        "pointLightDiffuse": [
+                            1.0,
+                            0.8212710618972778,
+                            0.3854734003543854,
+                            1.0
+                        ],
+                        "pointLightIntensity": 3.0,
+                        "pointLightRadius": 1200.0,
+                        "sourceLength": 0.0,
+                        "textureIES": "",
+                        "useIESIntensity": 0
+                    },
+                    "comRender": {
+                        "_operator_actorMtl": 0,
+                        "_tableName": "Render",
+                        "_tableType": "comRender",
+                        "acceptBake": 1,
+                        "acceptDecal": 1,
+                        "actorAlpha": 1.0,
+                        "actorAni": "",
+                        "actorBoundBoxColor": [
+                            1.0,
+                            1.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorBoundBoxGeometryColor": [
+                            1.0,
+                            1.0,
+                            1.0,
+                            0.10000000149011612
+                        ],
+                        "actorDetailIndex": 0,
+                        "actorEnableRender": 1,
+                        "actorModel": "",
+                        "actorMtl": "",
+                        "actorStateMachine": "",
+                        "actorVisible": 1,
+                        "castViceLightShadow": 0,
+                        "modelSet": "",
+                        "nvrtxCastPointLightShadow": 0,
+                        "nvrtxComputeExclusiveAnimation": 0,
+                        "nvrtxEffectiveRadius": 10000.0,
+                        "nvrtxForceOff": 0,
+                        "nvrtxForceOn": 0,
+                        "nvrtxHighPrecision": 0,
+                        "renderLevel": 1,
+                        "usedAsIcon": 0
+                    }
+                },
+                "item_1": {
+                    "Version": 1,
+                    "_tableName": "HouseModel Box",
+                    "_tableType": "HouseModelBox",
+                    "comBasic": {
+                        "_ignoreBatch": 0,
+                        "_tableName": "Basic",
+                        "_tableType": "comBasic",
+                        "actorBoundBoxFrequency": 1000,
+                        "actorBoundBoxMax": [
+                            2851.0,
+                            0.0,
+                            400.0
+                        ],
+                        "actorBoundBoxMin": [
+                            2059.0,
+                            -100.0,
+                            -400.0
+                        ],
+                        "actorLocalMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorRotationCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingRotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorSelectable": 1,
+                        "uniformScaling": 0
+                    },
+                    "comEditor": {
+                        "SaveAsSceneNode": 0,
+                        "_tableName": "Editor",
+                        "_tableType": "comEditor",
+                        "editorDeletable": 1,
+                        "editorOnly": 0,
+                        "editorReadOnly": 0,
+                        "editorSelectable": 1,
+                        "editorVisible": 2,
+                        "enableGroup": 1,
+                        "isSingleton": 0,
+                        "listInResourcePanel": 1,
+                        "saveSeparatelyFlag": 0,
+                        "templateFile": "housemodelbox.json"
+                    },
+                    "comGeoCuboid": {
+                        "Color": [
+                            0.23999999463558198,
+                            0.27000001072883608,
+                            0.4099999964237213,
+                            0.30000001192092898
+                        ],
+                        "DepthEnabled": 1,
+                        "Max": [
+                            396.0,
+                            0.0,
+                            400.0
+                        ],
+                        "MaxPosition": [
+                            2851.0,
+                            0.0,
+                            400.0
+                        ],
+                        "Min": [
+                            -396.0,
+                            -100.0,
+                            -400.0
+                        ],
+                        "MinPosition": [
+                            2059.0,
+                            -100.0,
+                            -400.0
+                        ],
+                        "Visible": 1,
+                        "WOMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            2455.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "_tableName": "GeoCuboid",
+                        "_tableType": "comGeoCuboid"
+                    },
+                    "comHouseModelBox": {
+                        "Max": [
+                            396.0,
+                            0.0,
+                            400.0
+                        ],
+                        "Min": [
+                            -396.0,
+                            -100.0,
+                            -400.0
+                        ],
+                        "_tableName": "HouseModelBox",
+                        "_tableType": "comHouseModelBox"
+                    }
+                },
+                "item_2": {
+                    "Version": 1,
+                    "_tableName": "Group Axis",
+                    "_tableType": "GroupAxis",
+                    "comBasic": {
+                        "_ignoreBatch": 0,
+                        "_tableName": "Basic",
+                        "_tableType": "comBasic",
+                        "actorBoundBoxFrequency": 1000,
+                        "actorBoundBoxMax": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorBoundBoxMin": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorLocalMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorRotationCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingRotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorSelectable": 1,
+                        "uniformScaling": 0
+                    },
+                    "comEditor": {
+                        "SaveAsSceneNode": 0,
+                        "_tableName": "Editor",
+                        "_tableType": "comEditor",
+                        "editorDeletable": 1,
+                        "editorOnly": 0,
+                        "editorReadOnly": 0,
+                        "editorSelectable": 1,
+                        "editorVisible": 2,
+                        "enableGroup": 1,
+                        "isSingleton": 0,
+                        "listInResourcePanel": 1,
+                        "saveSeparatelyFlag": 0,
+                        "templateFile": "groupaxis.json"
+                    },
+                    "comGeoArrowLine": {
+                        "Color": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.20000000298023225
+                        ],
+                        "DepthEnabled": 0,
+                        "Length": 100.0,
+                        "Visible": 2,
+                        "WOMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            2455.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "_tableName": "GeoArrowLine",
+                        "_tableType": "comGeoArrowLine"
+                    },
+                    "comGeoSphereMesh": {
+                        "Color": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.20000000298023225
+                        ],
+                        "DepthEnabled": 0,
+                        "MaxPosition": [
+                            2555.0,
+                            100.0,
+                            100.0
+                        ],
+                        "MinPosition": [
+                            2355.0,
+                            -100.0,
+                            -100.0
+                        ],
+                        "Radius": 100.0,
+                        "Visible": 2,
+                        "WOMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            2455.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "_tableName": "GeoSphereMesh",
+                        "_tableType": "comGeoSphereMesh"
+                    },
+                    "comGroupAxis": {
+                        "_tableName": "GroupAxis",
+                        "_tableType": "comGroupAxis"
+                    },
+                    "comRender": {
+                        "_operator_actorMtl": 0,
+                        "_tableName": "Render",
+                        "_tableType": "comRender",
+                        "acceptBake": 1,
+                        "acceptDecal": 1,
+                        "actorAlpha": 1.0,
+                        "actorAni": "",
+                        "actorBoundBoxColor": [
+                            1.0,
+                            1.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorBoundBoxGeometryColor": [
+                            1.0,
+                            1.0,
+                            1.0,
+                            0.10000000149011612
+                        ],
+                        "actorDetailIndex": 0,
+                        "actorEnableRender": 1,
+                        "actorModel": "",
+                        "actorMtl": "",
+                        "actorStateMachine": "",
+                        "actorVisible": 1,
+                        "castViceLightShadow": 0,
+                        "modelSet": "",
+                        "nvrtxCastPointLightShadow": 0,
+                        "nvrtxComputeExclusiveAnimation": 0,
+                        "nvrtxEffectiveRadius": 10000.0,
+                        "nvrtxForceOff": 0,
+                        "nvrtxForceOn": 0,
+                        "nvrtxHighPrecision": 0,
+                        "renderLevel": 1,
+                        "usedAsIcon": 0
+                    }
+                },
+                "item_3": {
+                    "Version": 1,
+                    "_tableName": "Cloth5_4_1002",
+                    "_tableType": "NPC",
+                    "comBasic": {
+                        "_ignoreBatch": 0,
+                        "_tableName": "Basic",
+                        "_tableType": "comBasic",
+                        "actorBoundBoxFrequency": 1000,
+                        "actorBoundBoxMax": [
+                            2850.728759765625,
+                            0.0000015139579545575544,
+                            399.503662109375
+                        ],
+                        "actorBoundBoxMin": [
+                            2059.271240234375,
+                            -518.7249755859375,
+                            -399.503662109375
+                        ],
+                        "actorLocalMatrix": [
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorRotationCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingCenter": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorScalingRotation": [
+                            0.0,
+                            0.0,
+                            0.0
+                        ],
+                        "actorSelectable": 1,
+                        "uniformScaling": 0
+                    },
+                    "comEditor": {
+                        "SaveAsSceneNode": 0,
+                        "_tableName": "Editor",
+                        "_tableType": "comEditor",
+                        "editorDeletable": 1,
+                        "editorOnly": 0,
+                        "editorReadOnly": 0,
+                        "editorSelectable": 1,
+                        "editorVisible": 2,
+                        "enableGroup": 1,
+                        "isSingleton": 0,
+                        "listInResourcePanel": 1,
+                        "saveSeparatelyFlag": 0,
+                        "templateFile": "npc.json"
+                    },
+                    "comRender": {
+                        "_operator_actorMtl": 0,
+                        "_tableName": "Render",
+                        "_tableType": "comRender",
+                        "acceptBake": 1,
+                        "acceptDecal": 1,
+                        "actorAlpha": 1.0,
+                        "actorAni": "",
+                        "actorBoundBoxColor": [
+                            1.0,
+                            1.0,
+                            0.0,
+                            1.0
+                        ],
+                        "actorBoundBoxGeometryColor": [
+                            1.0,
+                            1.0,
+                            1.0,
+                            0.10000000149011612
+                        ],
+                        "actorDetailIndex": 0,
+                        "actorEnableRender": 1,
+                        "actorModel": "data\\source\\home\\furniture\\cloth\\cloth5_4_1002.mesh",
+                        "actorMtl": "",
+                        "actorStateMachine": "",
+                        "actorVisible": 1,
+                        "castViceLightShadow": 0,
+                        "modelSet": "",
+                        "nvrtxCastPointLightShadow": 0,
+                        "nvrtxComputeExclusiveAnimation": 0,
+                        "nvrtxEffectiveRadius": 10000.0,
+                        "nvrtxForceOff": 0,
+                        "nvrtxForceOn": 0,
+                        "nvrtxHighPrecision": 0,
+                        "renderLevel": 1,
+                        "usedAsIcon": 0
+                    }
+                }
+            },
+            "enableScaleDelivery": 1,
+            "selectAll": 1,
+            "userdata": ""
+        },
+        "comGroupBBox": {
+            "BBoxMax": [
+                2851.0,
+                0.0000015139579545575544,
+                400.0
+            ],
+            "BBoxMin": [
+                2059.0,
+                -518.7249755859375,
+                -400.0
+            ],
+            "_tableName": "GroupBBox",
+            "_tableType": "comGroupBBox"
+        },
+        "comPrefab": {
+            "_apply": 0,
+            "_revert": 0,
+            "_tableName": "Prefab Instance",
+            "_tableType": "comPrefab",
+            "connectToPrefab": 1,
+            "prefabFile": "data/source/Home/furniture/cloth/Cloth5_4_1002_L.prefab",
+            "prefabID": "{dbd8e2d8-dcdb-4085-b583-226460123193}"
+        },
+        "comRender": {
+            "_operator_actorMtl": 0,
+            "_tableName": "Render",
+            "_tableType": "comRender",
+            "acceptBake": 1,
+            "acceptDecal": 1,
+            "actorAlpha": 1.0,
+            "actorAni": "",
+            "actorBoundBoxColor": [
+                1.0,
+                1.0,
+                0.0,
+                1.0
+            ],
+            "actorBoundBoxGeometryColor": [
+                1.0,
+                1.0,
+                1.0,
+                0.10000000149011612
+            ],
+            "actorDetailIndex": 0,
+            "actorDetailName": "",
+            "actorEnableRender": 1,
+            "actorModel": "",
+            "actorMtl": "",
+            "actorStateMachine": "",
+            "actorVisible": 1,
+            "castViceLightShadow": 0,
+            "modelSet": "",
+            "nvrtxCastPointLightShadow": 0,
+            "nvrtxComputeExclusiveAnimation": 0,
+            "nvrtxEffectiveRadius": 10000.0,
+            "nvrtxForceOff": 0,
+            "nvrtxForceOn": 0,
+            "nvrtxHighPrecision": 0,
+            "renderLevel": 1,
+            "usedAsIcon": 0
+        }
+    }
+}
