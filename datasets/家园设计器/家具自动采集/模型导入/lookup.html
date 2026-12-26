@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家具模型查询 · 家园蓝图</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#1c393a;background:#f1f4f1;font:14px/1.6 system-ui,"Microsoft YaHei",sans-serif}header{background:#123d3e;color:white}header div,main{max-width:1580px;margin:auto;padding:20px 3vw}header div,.bar,.pages{display:flex;align-items:center;gap:12px;flex-wrap:wrap}h1{font:600 24px/1.5 "Microsoft YaHei",sans-serif;margin:0 12px 0 0;letter-spacing:2px}header span{color:#b9d7d1}header a{color:white;margin-left:auto}button,input,select{font:inherit;color:inherit;border:1px solid #becdc8;background:white;border-radius:6px;padding:8px 10px;max-width:100%}button,select{cursor:pointer}button:hover,tr[data-id]:hover{background:#e9f2ed}button:disabled{opacity:.45;cursor:default}input[type=search]{flex:1;min-width:175px}input[type=number]{width:84px}label{display:inline-flex;gap:5px;align-items:center}select{max-width:220px}.bar{gap:8px;margin-bottom:12px}.bar b{margin-right:6px;font-weight:600}.note,small,.dim{color:#57716f}.grid{display:grid;grid-template-columns:minmax(420px,45fr) minmax(460px,55fr);gap:20px;margin-top:18px;align-items:start}section,article{border-radius:10px;background:#fff;border:1px solid #d8e2df;min-width:0;overflow:hidden}.pages{padding:11px 15px;gap:8px}.pages span{margin-right:auto}.pages button{padding:4px 10px}.scroll{max-height:calc(100vh - 336px);min-height:315px;overflow:auto}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{padding:10px;text-align:left;border-bottom:1px solid #e6ece9}td:last-child{font-size:13px}td:first-child,th:first-child{padding-left:16px}th{position:sticky;top:0;background:#f6f8f5;z-index:1;font-weight:500;color:#50706a}tr[data-id]{cursor:pointer}tr.selected{background:#dbefe8;box-shadow:inset 3px 0 #08776b}tr button{border:0;background:none;text-align:left;padding:0;font-weight:600}td small{display:block;font-size:12px}article{padding:20px 24px;color:#223a38}h2{display:inline;font-size:22px;line-height:1.5}h3{font-size:15px;margin:20px 0 5px}a{color:#08685e;text-underline-offset:4px;overflow-wrap:anywhere}.numbers{display:flex;gap:12px;flex-wrap:wrap;margin:13px 0}.numbers div{background:#eef5f1;padding:10px 16px;flex:1;border-radius:6px}.numbers strong{display:block;font-size:23px;color:#08685e}.numbers small{font-size:12px}.warn{color:#924919;padding:8px 12px;background:#fff6e6;border-radius:5px;margin:12px 0}img{width:100%;display:block;margin:12px auto 8px;border-radius:6px}dl{display:grid;grid-template-columns:120px 1fr;gap:4px 12px;margin:10px 0}dt{color:#59746e}dd{margin:0;overflow-wrap:anywhere}.unit{display:flex;justify-content:space-between;gap:18px;padding:6px 0;border-bottom:1px solid #e7eeeb;overflow-wrap:anywhere}.unit b{flex-shrink:0}.blank{padding:38px;text-align:center}.id{margin-left:12px;color:#68817c;font:16px monospace}.note{font-size:13px}details{margin-top:14px}summary{cursor:pointer}footer{margin:18px 0;color:#617871}#results small{line-height:1.5}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.scroll{max-height:36vh;min-height:180px}article{padding:16px}.numbers strong{font-size:19px}th,td{padding:7px;font-size:13px}header div{gap:5px}header a{margin:0}dl{grid-template-columns:95px 1fr}}
+</style>
+<header><div><h1>家具模型查询</h1><span id="summary"></span><a href="全库模型进度.csv">全库表格</a><a href="先读我.txt" style="margin-left:8px">数据说明</a></div></header>
+<main>
+<div class="bar"><input id="find" type="search" placeholder="搜索型号、名称或资源名" aria-label="搜索家具"><select id="cat" aria-label="家具分类"><option value="">全部分类</option></select><select id="kind" aria-label="核对状态"><option value="">全部状态</option></select><button id="reset">重置筛选</button></div>
+<div class="bar"><b>可用空间（米）</b><label>宽 <input id="width" type="number" min="0" step="any" placeholder="不限"></label><label>高 <input id="height" type="number" min="0" step="any" placeholder="不限"></label><label>深 <input id="depth" type="number" min="0" step="any" placeholder="不限"></label><label><input id="turn" type="checkbox">允许水平转 90°</label><label><input id="mesh" type="checkbox">只看有三视图的型号</label></div>
+<div class="note">按模型原始外框筛选，未套用游戏缩放。尺寸依次为 X 宽、Y 高、Z 深，单位米。候选与辅助框需另行核对。</div>
+<div class="grid">
+<section><div class="pages"><span id="count" aria-live="polite"></span><button id="prev">上一页</button><button id="next">下一页</button></div>
+<div class="scroll" id="scroll"><table><thead><tr><th>型号</th><th>家具</th><th>宽 × 高 × 深</th></tr></thead><tbody id="results"></tbody></table></div></section>
+<article id="detail"></article></div>
+<footer>点击三视图可放大。外框包括出檐和装饰，游戏锚点、碰撞与通行仍需在实际场景核对。</footer>
+</main>
+<script id="models" type="application/json"><!-- RECORDS --></script>
+<script>
+'use strict'
+const el=id=>document.getElementById(id),all=JSON.parse(el('models').textContent),map=new Map(all.map(x=>[x.id,x]))
+const fmt=n=>n==null?'—':n!==0&&Math.abs(n)<.0001?n.toPrecision(2):Number(n.toFixed(4)),dim=a=>a?a.map(fmt).join(' × '):'—'
+const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const fields=['width','height','depth'],limit=40
+let subset=[],page=0,id=map.has(+location.hash.slice(1))?+location.hash.slice(1):19213
+el('summary').textContent='家园蓝图  /  '+all.length.toLocaleString('zh-CN')+' 个编号'
+for(const [select,key] of [['cat','c'],['kind','t']])for(const v of Array.from(new Set(all.map(x=>x[key]))).sort((a,b)=>a.localeCompare(b,'zh-CN'))){
+  const op=document.createElement('option');op.textContent=op.value=v;el(select).appendChild(op)
+}
+function show(x){
+  const out=el('detail')
+  if(!x){out.innerHTML='<div class="blank">没有符合条件的家具，请调整筛选。</div>';return}
+  const content=['<h2>'+esc(x.n)+'</h2><span class="id">'+x.id+'</span><div class="dim">'+esc(x.c)+'　/　'+esc(x.t)+(x.t!==x.b?'　·　'+esc(x.b):'')+'</div>']
+  if(x.v)content.push('<div class="numbers">'+x.v.map((n,i)=>'<div><small>'+['X 宽','Y 高','Z 深'][i]+' · 米</small><strong>'+fmt(n)+'</strong></div>').join('')+'</div>')
+  if(x.r.length)content.push('<div class="warn">'+esc(x.r.join('，'))+'</div>')
+  if(x.g)content.push('<a target="_blank" rel="noopener" href="'+esc(x.g)+'"><img src="'+esc(x.g)+'" alt="三视图和水平截面"></a>')
+  if(x.h)content.push('<p>正投影空白区约 '+fmt(x.h.widthM)+' × '+fmt(x.h.heightM)+' 米，下沿距模型底部 '+fmt(x.h.bottomFromFrameM)+' 米。不能据此判断通行。</p>')
+  if(x.z){
+    content.push('<h3>'+x.z.length+' 个候选部件</h3><p>'+(x.t==='地表材质'?'地表着色材质没有独立模型尺寸。':'整组尺寸随放置方式变化。以下仅列单元外框，组合规则待核。')+'</p>')
+    if(x.l)content.push('<button id="linked">查看关联单件 '+x.l+'</button>')
+    for(const [p,v] of x.z)content.push('<div class="unit"><span>'+esc(p.split('/').pop())+'</span><b>'+dim(v)+'</b></div>')
+  }
+  const scale=x.s?.mode==='uniform'?'等比 '+x.s.range?.join(' – ')+' 倍':x.s?.mode==='xyz'?'分轴 '+x.s.axesXYZ?.map(a=>a.join(' – ')).join(' / ')+' 倍':'沿用原设置'
+  content.push('<dl>')
+  for(const [key,value] of [['几何中心 XYZ',x.o?.map(fmt).join('，')],['家园模型框',x.f&&dim(x.f)],['房屋放置框',x.p&&dim(x.p)],['声明外框',x.d&&dim(x.d)],['子件并框',x.m&&dim(x.m)],['原规格',x.a?.some(v=>v!=null)&&dim(x.a)],['缩放',scale],['已核挂点',x.w?x.w+' 个':null],['资源路径',x.u]]){
+    if(value)content.push('<dt>'+key+'</dt><dd>'+esc(value)+'</dd>')
+  }
+  content.push('</dl>')
+  if(x.j)content.push('<a href="'+esc(x.j)+'" target="_blank" rel="noopener">打开几何明细</a>　')
+  if(x.g)content.push('<a href="'+esc(x.g)+'" target="_blank" rel="noopener">放大三视图</a>')
+  out.innerHTML=content.join('')
+  if(x.l&&el('linked'))el('linked').onclick=()=>{reset();el('find').value=x.l;id=x.l;filter()}
+}
+function draw(){
+  const slice=subset.slice(page*limit,(page+1)*limit)
+  el('count').textContent=subset.length+' 款　'+(subset.length?page+1:0)+' / '+Math.ceil(subset.length/limit)+' 页'
+  el('prev').disabled=!page;el('next').disabled=(page+1)*limit>=subset.length
+  el('results').innerHTML=slice.map(x=>'<tr data-id="'+x.id+'" class="'+(id===x.id?'selected':'')+'"><td>'+x.id+'</td><td><button>'+esc(x.n)+'</button><small>'+esc(x.c)+'</small></td><td>'+dim(x.v)+'<small>'+esc(x.t)+'</small></td></tr>').join('')
+  show(map.get(id))
+}
+function filter(){
+  const q=el('find').value.trim().toLowerCase(),cat=el('cat').value,kind=el('kind').value,limits=fields.map(k=>el(k).value===''?Infinity:Math.max(+el(k).value,0))
+  const fits=v=>v.every((n,i)=>n<=limits[i]+.000001),check=limits.some(Number.isFinite)
+  subset=all.filter(x=>(!q||[x.id,x.n,x.u].join(' ').toLowerCase().includes(q))&&(!cat||x.c===cat)&&(!kind||x.t===kind)&&(!el('mesh').checked||x.g)&&
+    (!check||x.v&&(fits(x.v)||el('turn').checked&&fits([x.v[2],x.v[1],x.v[0]]))))
+  if(+q&&subset.some(x=>x.id===+q))id=+q
+  const i=subset.findIndex(x=>x.id===id)
+  if(i<0)id=subset[0]?.id
+  page=Math.max(0,Math.floor(i/limit))
+  draw()
+  el('scroll').scrollTop=0
+  document.querySelector('tr.selected')?.scrollIntoView({block:'nearest'})
+}
+function reset(){
+  for(const key of ['find','cat','kind',...fields])el(key).value=''
+  el('mesh').checked=el('turn').checked=false
+  id=19213
+}
+el('results').onclick=e=>{const row=e.target.closest('tr[data-id]');if(row){id=+row.dataset.id;draw()}}
+for(const key of ['find','cat','kind','turn','mesh',...fields])el(key).oninput=filter
+for(const key of ['prev','next'])el(key).onclick=()=>{page+=key==='next'?1:-1;id=subset[page*limit].id;draw();el('scroll').scrollTop=0}
+el('reset').onclick=()=>{reset();filter()}
+filter()
+</script></html>

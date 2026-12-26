@@ -1,0 +1,159 @@
+{
+    "LOD": [
+        {
+            "Group": [
+                {
+                    "Name": "Group0",
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_lod1.jsondef",
+                                "Version": 2
+                            },
+                            "Name": "",
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\jn_hblocks_m_translucent01_01.tga"
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "BlendMode": 12,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 0,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "UseDX9Lighting": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                },
+                {
+                    "Name": "",
+                    "Subset": [
+                        {
+                            "Info": {
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize_lod1.jsondef",
+                                "Version": 2
+                            },
+                            "Name": "",
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\jn_hblocks_m_translucent01_01.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\jn_hblocks_m_translucent01_01_mre.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1
+                                },
+                                {
+                                    "Name": "BaseColor_ContrastAdjust",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 0
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1.1813999414444
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1,
+                                        1,
+                                        1,
+                                        0
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0,
+                                        0,
+                                        0,
+                                        1
+                                    ]
+                                }
+                            ],
+                            "RenderState": {
+                                "AlphaRef": 230,
+                                "AlphaRef2": 0,
+                                "BlendMode": 12,
+                                "CreatShadow": 1,
+                                "DistortionMode": 0,
+                                "OITOptimiseOption": 1,
+                                "OITWorkflow": 0,
+                                "TwoSide": 0,
+                                "UseDX9Lighting": 0,
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "UseDX9Detail": 0,
+    "UseDX9Lighting": 0
+}
