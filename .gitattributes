@@ -1,6 +1,7 @@
 * text=auto eol=lf
 *.blueprintx16 binary
-/models/packs/*.json -text -diff linguist-generated=true
+/models/packs/*.js -text -diff linguist-generated=true
+/打开蓝图工坊.html -text -diff linguist-generated=true
 /models/views/*.json -diff linguist-generated=true
 /models/index.json -diff linguist-generated=true
 /data/**/*.json linguist-generated=true
