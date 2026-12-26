@@ -1,0 +1,400 @@
+{
+    "UseDX9Lighting": 0,
+    "UseDX9Detail": 0,
+    "EnableRenderCache": 0,
+    "LOD": [
+        {
+            "Group": [
+                {
+                    "Name": "Default",
+                    "Subset": [
+                        {
+                            "Name": "Subset0",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\wa_qdhÃñ¾Ó001_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\wa_qdhÃñ¾Ó001_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\maps_source\\texture\\wa_qdhÃñ¾Ó001_01h_nor.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "BaseColor_ContrastAdjust",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.529411792755127,
+                                        0.615686297416687,
+                                        0.7967040538787842,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        },
+                        {
+                            "Name": "Subset1",
+                            "Info": {
+                                "Version": 2,
+                                "RefPath": "data\\material\\material_mb\\mtl_std_colorize.jsondef"
+                            },
+                            "RenderState": {
+                                "bOverWriteRS": 1,
+                                "nRenderState": 0,
+                                "AlphaRef": 128,
+                                "AlphaRef2": 128,
+                                "TwoSide": 0,
+                                "CreatShadow": 1,
+                                "BlendMode": 0,
+                                "OITWorkflow": 0,
+                                "OITOptimiseOption": 0,
+                                "TransparentFogEffect": 0,
+                                "Maskbits": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "MaskbitsDesc": [
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED",
+                                    "UNUSED"
+                                ],
+                                "EnableRendering": 1,
+                                "UseDX9Lighting": 0,
+                                "DistortionMode": 0
+                            },
+                            "Param": [
+                                {
+                                    "Name": "BaseColorMap",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\hp_house02_m_wall_01_01h.tga"
+                                },
+                                {
+                                    "Name": "Map(MRE)",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\hp_house02_m_wall_01_01h_mre.tga"
+                                },
+                                {
+                                    "Name": "Normal Map",
+                                    "Type": "Texture",
+                                    "Value": "data\\source\\home\\texture\\hp_house02_m_wall_01_01h_nor.tga"
+                                },
+                                {
+                                    "Name": "Area1_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area1_metalAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area1_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Area2_RContrastEnhance",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Area2_roughAdjust",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "BaseColor_ContrastAdjust",
+                                    "Type": "Float",
+                                    "Value": 0.0
+                                },
+                                {
+                                    "Name": "Brightness",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "Saturation",
+                                    "Type": "Float",
+                                    "Value": 1.0
+                                },
+                                {
+                                    "Name": "adjRange_high",
+                                    "Type": "Float",
+                                    "Value": 250.0
+                                },
+                                {
+                                    "Name": "adjRange_low",
+                                    "Type": "Float",
+                                    "Value": 5.0
+                                },
+                                {
+                                    "Name": "BaseColor_colorizeColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        1.0,
+                                        1.0,
+                                        1.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "Emissive Color",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                },
+                                {
+                                    "Name": "HighlightColor",
+                                    "Type": "Color",
+                                    "Value": [
+                                        0.0,
+                                        0.0,
+                                        0.0,
+                                        1.0
+                                    ]
+                                }
+                            ],
+                            "RenderCache": {
+                                "Format": "KG3D_RENDER_CACHE_FORMAT_NONE",
+                                "Width": 0,
+                                "Height": 0
+                            }
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
