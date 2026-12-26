@@ -1,0 +1,18 @@
+{
+  "name": "jx3-home-designer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "剑网3家园蓝图工坊和离线家具灰模库",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test tests/*.test.cjs",
+    "verify": "node scripts/verify.cjs",
+    "verify:all": "node scripts/verify.cjs --all",
+    "check": "npm test && npm run verify && npm run build"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "three": "0.187.0"
+  }
+}

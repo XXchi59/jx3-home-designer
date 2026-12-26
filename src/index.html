@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'self'; img-src data:; connect-src 'none'; base-uri 'none'">
+<title>蓝图工坊 · 剑网3家园</title><style>/* CSS */</style>
+</head>
+<body>
+<header>
+ <div class="wrap bar">
+  <svg class="seal" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="42" height="42" rx="8"/><path d="M8 15q9-1 14-8 5 7 14 8H8zm4 1v5m20-5v5M6 21h32m-30 3h28M12 24v11m5-11v11m10-11v11m5-11v11M7 35h30M22 14v7"/></svg>
+  <div class="signature"><h1>蓝图工坊</h1><small>制作者　唯我独尊-月深</small></div><span class="sub">剑网3 家园</span>
+  <div class="tools"><span class="local"><i></i>本地离线</span>
+  <button class="ghost" id="treeDemo" title="重新打开《雾隐渡·万棺树·百米内》">万棺树示例</button>
+  <button class="ghost" id="vault">家具总库</button><button class="ghost" id="rowPhoto">批量校准</button><button class="ghost" id="measure">截图测量</button><button class="ghost" id="catalog">家具图鉴</button><button class="ghost" id="groups">组合记录</button><button class="ghost" id="reset">校准样例</button><button class="ghost" id="help">使用说明</button></div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="files">
+   <div class="slot" id="slotA">
+    <button class="drop" id="loadA"><b>A</b><span><small id="stateA">原始蓝图</small><strong id="nameA"></strong></span><span class="repl">选择文件</span></button>
+   </div>
+   <span class="arrow">→</span>
+   <div class="slot" id="slotB">
+    <button class="drop" id="loadB"><b>B</b><span><small>游戏回导 / 对照蓝图</small><strong id="nameB"></strong></span><span class="repl">选择文件</span></button>
+    <button class="clear" id="clearB" title="移除对照" aria-label="移除对照">×</button>
+   </div>
+   <input type="file" id="picker" accept=".blueprintx,.blueprintx16" hidden>
+ </div>
+ <div id="error" role="alert" hidden></div>
+ <section class="workspace">
+  <article class="paper viewer">
+   <div class="mapbar">
+    <h2 id="maptitle">宅地布点</h2>
+    <button type="button" id="basementOpen">地下室施工</button>
+    <div class="seg" id="plane"><button data-value="3d" class="on">3D 透视</button><button data-value="xz">俯视</button><button data-value="xy">正视</button><button data-value="zy">侧视</button></div>
+    <select id="level" aria-label="楼层"><option>地表</option><option>地下</option><option>全部楼层</option></select>
+    <select id="area" aria-label="场景"><option value="">全部场景</option></select>
+   </div>
+   <div class="canvasbox">
+     <canvas id="plan" aria-label="家具投影轮廓与布点图" hidden></canvas>
+     <canvas id="space" aria-label="可旋转缩放的家具模型"></canvas>
+     <div id="geometryTools"><select id="dimensions" aria-label="预排依据"><option value="model">编辑器模型</option><option value="legacy">原库参考</option></select><label><input type="checkbox" id="showOverlap" checked>重叠提示</label></div>
+     <div id="ring" hidden></div><div id="empty3" hidden></div>
+     <div id="compass" aria-hidden="true"><i><b>X</b></i><i><b>Y</b></i><i><b>Z</b></i></div>
+     <div id="modelhint">拖动旋转　右键平移　双击聚焦</div>
+     <div class="corner"><span id="axes">X / Z</span><span id="land"></span></div>
+     <div class="hover" id="hover" hidden></div>
+     <div class="zoom"><button id="zoomSelection" disabled title="聚焦选中的实例">聚焦</button><button id="plus" title="放大">＋</button><button id="minus" title="缩小">−</button><button id="fit">全览</button></div>
+     <div class="selected" id="focus" hidden></div>
+   </div>
+   <div class="legends" id="legend2" hidden><span><i></i>家具</span><span><i></i>建筑与构件</span><span><i></i>灯光与特效</span><span><i></i>变更</span><label id="pathlabel"><input type="checkbox" id="routes" checked>原案路线</label><span id="mapcount"></span></div>
+   <div class="legends" id="legend3">
+    <label><input type="checkbox" id="markers" checked>显示未知</label>
+    <label><input type="checkbox" id="quality">按尺寸来源着色</label>
+    <label id="fullMeshesLabel" hidden title="载入当前筛选内全部可用网格。大型场景会增加显卡负担。"><input type="checkbox" id="fullMeshes">全部灰模</label>
+    <div id="palette" hidden><span>网格 / 测量</span><span>外框 / 规格</span><span>推算</span><span>冲突</span></div>
+    <span id="meshStatus" role="status"></span>
+    <span id="mapcount3"></span>
+   </div>
+   <div id="fallback" role="status" hidden></div>
+  </article>
+  <aside class="paper">
+    <div class="tabs" id="tabs"><button data-value="diff" class="on">回导核对</button><button data-value="info">蓝图明细</button><button data-value="inspect">点位检查</button><button data-value="edit">编辑</button></div>
+    <div class="panel" id="panel"></div>
+    <div class="history" id="history" hidden><span id="edcount"></span><button id="undo">撤销</button><button id="redo">重做</button><button id="revert">还原</button></div>
+    <div class="actions">
+     <button class="primary" id="report">导出核对报告</button><button id="save">另存 A 蓝图</button>
+    </div>
+  </aside>
+ </section>
+ <section class="paper inventory">
+  <div class="tablebar"><h2>点位清单</h2><span id="total"></span>
+   <select id="kind" aria-label="清单范围"></select>
+   <input id="search" placeholder="搜索家具、模型号、实例号…" aria-label="搜索点位" type="search">
+   <button id="export">导出 CSV</button><button id="bundle">记录组合</button><button id="unpick" hidden>清空勾选</button>
+  </div>
+  <div class="scroller"><table><thead><tr><th>家具 / 类型</th><th>场景 · 用途</th><th>模型号</th><th>实例 A → B</th><th>坐标 X / Y / Z（米）</th><th>倍率</th><th>核对结果</th></tr></thead><tbody id="body"></tbody></table></div>
+  <div class="paging"><span id="tip">点选一行，在图中查看相应位置。</span><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></div>
+ </section>
+ <footer>模型原点暂与摆放点对齐，游戏锚点、碰撞及通行待核。编辑只操作副本。<span>剑网3家园 · 蓝图格式 v7</span></footer>
+</main>
+<dialog id="modal"><div id="content"></div><div class="modalbuttons"><button id="cancel">关闭</button><button class="primary" id="confirm" hidden>确定</button></div></dialog>
+<div id="busy" role="status">正在解析与核对…</div>
+<script>
+async function startWorkshop() {
+  const encoded = /* DATA */
+  const compressed = Uint8Array.fromBase64 ? Uint8Array.fromBase64(encoded) : Uint8Array.from(atob(encoded), c => c.charCodeAt(0))
+  const stream = new Blob([compressed]).stream().pipeThrough(new DecompressionStream('gzip'))
+  const KIT = await new Response(stream).json();
+  /* JS */
+}
+startWorkshop().catch(error => {
+  document.getElementById('busy').hidden = true
+  const alert = document.getElementById('error')
+  alert.hidden = false
+  alert.textContent = '无法加载内置数据，请使用支持 gzip 解压的新版 Chrome 或 Edge。' + error.message
+  console.error(error)
+})
+</script>
+</body></html>

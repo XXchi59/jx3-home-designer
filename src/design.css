@@ -1,0 +1,52 @@
+#geometryTools{position:absolute;top:14px;left:50%;transform:translateX(-50%);z-index:2;display:flex;align-items:center;gap:10px;border:1px solid #c7d9d2;background:#fffef9f5;border-radius:8px;padding:4px 10px 4px 4px;color:var(--teal);box-shadow:0 3px 12px #26453d12;white-space:nowrap;font-size:12px}
+#geometryTools label{display:flex;gap:4px;align-items:center;cursor:pointer}
+#dimensions{border:0;background:#dfede6;color:#205f56;padding:4px 6px;font-size:12px;font-weight:600}
+#showOverlap{accent-color:var(--teal);margin:0}
+#meshStatus{color:#186958}
+#legend3{gap:10px;min-height:47px}
+#legend3:has(#palette:not([hidden])) #meshStatus{display:none}
+#placement{display:grid;gap:3px;background:#edf4ef;color:#235c50;font-size:12px;padding:9px 11px;border-radius:7px;font-variant-numeric:tabular-nums}
+#placement[data-trial=yes]{background:#fff1d9;color:#72421d}
+#placement b,#placement strong{color:#a44121}
+#placement small{font-size:11px}
+#editor .turns{display:flex;gap:6px}
+#editor .turns button{flex:1;font-size:12px;padding:5px 1px}
+#editor #trial{background:#e4f2ea;color:var(--teal);border-color:#aac9b9;font-weight:600}
+.model-card,.jc-detail .model-card{display:block;padding:10px 12px;margin:10px 0;width:100%;background:#f2f7f3;border:1px solid #ceded6;text-align:left;color:var(--teal);border-radius:9px}
+.model-card:hover,.jc-detail .model-card:hover{background:#e8f4ed;border-color:#82b6a4}
+.model-card>span:first-child,.model-line,.model-unit{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.model-card em{font-style:normal;font-size:12px}
+.model-card>small,.jc-detail .model-card>small{display:block;color:#637d75;font-size:11px;margin-top:6px}
+.orthos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.orthos figure{margin:0;padding:5px 2px;text-align:center;background:#fffffc;border:1px solid #dbe5dd;border-radius:6px}
+.orthos svg{position:static;display:block;width:100%;height:auto}
+.orthos figcaption{font-size:12px;color:#264f46}
+.orthos figcaption small{color:#81958c;font-size:10px}
+.model-card figure>small{display:none}
+.model-sheet{width:min(970px,94vw);max-height:90vh;padding:0;overflow:auto;color:var(--ink);border-radius:14px}
+.model-sheet header{display:flex;justify-content:space-between;align-items:center;background:#194b43;color:white;position:sticky;top:0;padding:18px 26px;gap:16px}
+.model-sheet header small{color:#cae0d8}.model-sheet header h2{color:white;margin:4px 0 0;font-size:22px}
+.model-sheet header button{background:#ffffff15;border-color:#ffffff68;color:#fff}
+.model-content{padding:20px 26px 22px;line-height:1.65}
+.model-sheet .orthos{gap:12px;margin:12px 0}
+.model-sheet figure{padding:12px;background:#f8faf7}
+.model-sheet figcaption{font-weight:bold;font-size:15px}
+.model-sheet figure>small{font:13px var(--num);color:#245147}
+.model-sheet p{font-size:13px;color:#62776d;margin:9px 0}
+.model-sheet .model-warning{color:#9e4c24}
+.model-sheet dl{display:grid;grid-template-columns:116px minmax(0,1fr);gap:6px 10px;margin:18px 0;font-size:14px}
+.model-sheet dt{color:#687971}.model-sheet dd{margin:0;overflow-wrap:anywhere}
+.model-line{font-size:14px;color:#256a5e}.model-line input{accent-color:var(--teal)}
+.model-unit{font-size:13px;padding:6px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.model-unit b{flex-shrink:0}
+.model-disclaimer{padding:12px;background:#f4f2e7;border-radius:8px}
+.model-card .mc-size{display:block;font:600 14px/1.6 var(--num);padding-top:4px;color:#235b51}
+.model-stage{position:relative;height:clamp(240px,42vh,520px);background:linear-gradient(155deg,#faf8f1,#edf4f0);border:1px solid #dbe5dd;border-radius:9px;overflow:hidden;margin:12px 0}
+.model-stage span{position:absolute;left:12px;bottom:12px;background:#fffefaed;color:var(--teal);border-radius:5px;padding:4px 8px;font-size:12px;pointer-events:none}
+.model-sheet .model-line{flex-wrap:wrap;justify-content:flex-start}
+.model-sheet .model-line label{margin-left:auto}
+.model-sheet .model-line .orbit{font-size:13px;padding:5px 12px;background:#e0efe8;color:#135749}
+.model-sheet [hidden]{display:none}
+#editor .cmd{position:sticky;bottom:-10px;z-index:1;padding:5px 0;background:#fffefa}
+#editor .out:empty{display:none}
+@media(max-width:690px){.model-sheet .orthos{grid-template-columns:1fr}.model-sheet figure svg{max-height:170px}.model-content{padding:14px}.model-sheet dl{grid-template-columns:90px 1fr}.model-unit{align-items:flex-start;flex-direction:column;gap:3px}#geometryTools{top:63px}#modelhint{max-width:68%}}
