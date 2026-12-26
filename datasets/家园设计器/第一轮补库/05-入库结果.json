@@ -1,0 +1,166 @@
+{
+  "batch": "第一轮补库",
+  "input": "家具采集01·145款·整宅.blueprintx16",
+  "output": "第一轮导出.blueprintx16",
+  "sha256": "2c6e1298c5b5987f1ae90050500f9217bf89b9bd265faaa3e1ca3534fc4ad3f8",
+  "nativeChecksum": "703311be56f018b061680290b391a1f5",
+  "modelsExpected": 145,
+  "modelsReceived": 145,
+  "missing": [],
+  "extra": [],
+  "summary": {
+    "source": {
+      "file": "家具采集01·145款·整宅.blueprintx16",
+      "nativeChecksum": "ee73909f819b1b79f46f2dc206da23be",
+      "bytes": 20578,
+      "version": 7,
+      "global": true,
+      "dimensionsM": [
+        212,
+        216
+      ],
+      "boundsCm": [
+        -10600,
+        -4000,
+        -10800,
+        10600,
+        10000,
+        10800
+      ],
+      "nextId": 380,
+      "nodes": 668,
+      "instances": 377,
+      "counts": {
+        "furniture": 136,
+        "base": 9,
+        "light": 2,
+        "part": 230,
+        "structure": 0
+      },
+      "models": 136,
+      "roundTripByteIdentical": true
+    },
+    "returned": {
+      "file": "第一轮导出.blueprintx16",
+      "nativeChecksum": "703311be56f018b061680290b391a1f5",
+      "bytes": 20578,
+      "version": 7,
+      "global": true,
+      "dimensionsM": [
+        212,
+        216
+      ],
+      "boundsCm": [
+        -9299.984375,
+        -400,
+        -9699.984375,
+        8500,
+        1517.0699462890625,
+        9800
+      ],
+      "nextId": 380,
+      "nodes": 668,
+      "instances": 377,
+      "counts": {
+        "furniture": 136,
+        "base": 9,
+        "light": 2,
+        "part": 230,
+        "structure": 0
+      },
+      "models": 136,
+      "roundTripByteIdentical": true
+    },
+    "comparison": {
+      "stats": {
+        "same": 377,
+        "changed": 0,
+        "added": 0,
+        "removed": 0,
+        "renumbered": 0,
+        "renumberedOnly": 0,
+        "moved": 0,
+        "rotated": 0,
+        "scaled": 0,
+        "attachment": 0,
+        "connections": 0
+      },
+      "raw": {
+        "exact": false,
+        "sameLayout": true,
+        "paired": 668,
+        "rawTransforms": 0,
+        "renumbered": 0,
+        "opaqueLights": 2,
+        "other": 0,
+        "offset": 0,
+        "bounds": true,
+        "nextId": false,
+        "header": false,
+        "root": false
+      },
+      "warnings": [],
+      "options": {
+        "position": 0.01,
+        "angle": 0.1,
+        "scale": 0.001,
+        "matchRadius": 1
+      }
+    },
+    "note": "文件级检查。坐标以米计，Y 轴向上。整宅位置相对宅地根节点。内建灯光位置取父件参考点。外观、可见性、碰撞和通行仍需实景确认。"
+  },
+  "sameNativeSubtrees": 143,
+  "lightsChanged": [
+    {
+      "model": 19752,
+      "name": "亭下观灯",
+      "code": "L05"
+    },
+    {
+      "model": 21026,
+      "name": "纯阳宫庭灯",
+      "code": "L06"
+    }
+  ],
+  "before": 239,
+  "previousExportsAdded": 33,
+  "addedThisBatch": 145,
+  "now": 417,
+  "observedInAnyReturn": 418,
+  "mountedOnly": [
+    {
+      "model": 12543,
+      "name": "2x2米",
+      "count": 2260
+    }
+  ],
+  "manualPending": [
+    {
+      "model": 14547,
+      "name": "光源·绿·8米"
+    },
+    {
+      "model": 14548,
+      "name": "光源·青·8米"
+    },
+    {
+      "model": 19806,
+      "name": "赤发鬼面"
+    },
+    {
+      "model": 20882,
+      "name": "青天太极幡"
+    },
+    {
+      "model": 20883,
+      "name": "伴青香鼎"
+    },
+    {
+      "model": 21204,
+      "name": "土陶罐子"
+    }
+  ],
+  "catalogOnly": 8855,
+  "structureModels": 7,
+  "note": "回导不含真实外框或碰撞数据，不据此判定画面是否可见。两款庭灯保留原样件和回导样件。"
+}
